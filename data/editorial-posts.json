@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-11-30T01:17:15.221016+00:00",
-  "article_count": 136,
+  "generated_at": "2026-11-30T10:35:45.090574+00:00",
+  "article_count": 137,
   "articles": [
     {
       "id": "em-c5392a2b0c",
@@ -234,6 +234,32 @@
         "fraude rural",
         "desinformação",
         "economia"
+      ]
+    },
+    {
+      "id": "em-2176055d54",
+      "title": "Investigação sobre marcas de OVNI deixadas em Ituporanga no ano de 1995",
+      "excerpt": "Um avistamento diurno em Ituporanga, Santa Catarina, em 1995, deixou rastros físicos chamuscados na vegetação e solo impermeabilizado, gerando forte repercussão.",
+      "category": "ufologia",
+      "category_label": "Ufologia",
+      "published_at": "2026-11-17T13:44:30+00:00",
+      "generated_at": "2026-11-30T10:31:14.743402+00:00",
+      "source_name": "Enigma Mundi",
+      "primary_source_name": "Fenomenum Brasil",
+      "source_url": "https://fenomenum.com.br/ovni-deixou-marcas-em-ituporanga-sc/",
+      "url": "https://fenomenum.com.br/ovni-deixou-marcas-em-ituporanga-sc/",
+      "path": "artigos/investigação-sobre-marcas-de-ovni-deixadas-em-ituporanga-no--2176055d54.html",
+      "status": "published",
+      "post_type": "original_article",
+      "image_url": "https://fenomenum.com.br/wp-content/uploads/2026/11/ituporanga-1.jpg",
+      "image_source_url": "https://fenomenum.com.br/ovni-deixou-marcas-em-ituporanga-sc/",
+      "image_alt": "Investigação sobre marcas de OVNI deixadas em Ituporanga no ano de 1995",
+      "tags": [
+        "Ituporanga",
+        "Santa Catarina",
+        "Ufologia",
+        "OVNI",
+        "Fenômenos Incomuns"
       ]
     },
     {
