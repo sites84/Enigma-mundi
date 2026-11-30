@@ -1,37 +1,21 @@
 {
-  "updated_at": "2026-11-29T19:11:41.278222+00:00",
+  "updated_at": "2026-11-30T01:17:15.224386+00:00",
   "provider": "gemini",
-  "model": "gemini-3.5-flash-lite",
+  "model": "gemini-3.8-flash",
   "existing_articles": 136,
-  "generated_this_run": 1,
-  "status": "partial_quota_exhausted",
+  "generated_this_run": 0,
+  "status": "quota_exhausted",
   "errors": [
     {
-      "url": "https://mufon.com/2026/11/29/mufon-presents-tech-troubles-are-novembers-outages-linked-to-ufos-2027",
-      "error": "MUFON UFO News: Nenhum dos modelos Gemini disponíveis produziu uma reportagem válida. gemini-3.8-flash: API gemini retornou HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a | gemini-2.5-flash: API gemini retornou HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flas"
+      "url": "https://www.atlasobscura.com/articles/bigfoot-footprint-records-released-here-s-what-we-know",
+      "error": "Atlas Obscura: The read operation timed out"
     },
     {
-      "url": "https://inexplicata.blogspot.com/2026/11/argentina-alleged-ufos-spotted-hovering_0194104768.html",
-      "error": "Inexplicata — Journal of Hispanic Ufology: HTTP Error 429: Too Many Requests"
-    },
-    {
-      "url": "https://fenomenum.com.br/ovni-deixou-marcas-em-ituporanga-sc",
-      "error": "Fenomenum Brasil: The read operation timed out"
-    },
-    {
-      "url": "https://www.conspiracywatch.info/en/nothing-they-said-made-sense-down-the-rabbit-hole-with-britains-sovereign-citizens",
-      "error": "Conspiracy Watch: The read operation timed out"
-    },
-    {
-      "url": "https://www.unexplained-mysteries.com/news/400197/pilots-spot-pill-shaped-ufo-hovering-near-their-plane-over-ohio",
-      "error": "Unexplained Mysteries: The read operation timed out"
-    },
-    {
-      "url": "https://www.theguardian.com/world/2026/nov/27/australian-pro-democracy-activist-detained-vietnam-united-nations-statement-ntwnfb",
-      "error": "The Guardian — Space: QUOTA_EXHAUSTED: API gemini retornou HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/gener"
+      "url": "https://fenomenum.com.br/um-caso-de-pouso-de-ovni-em-madagascar",
+      "error": "Fenomenum Brasil: QUOTA_EXHAUSTED: API gemini retornou HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/gener"
     }
   ],
-  "candidate_count": 80,
-  "attempted_this_run": 7,
+  "candidate_count": 85,
+  "attempted_this_run": 2,
   "message": "Cota do Gemini atingida; geração interrompida para evitar tentativas inúteis. Reportagens válidas já geradas foram preservadas."
 }
