@@ -1,8 +1,60 @@
 {
   "version": 1,
-  "generated_at": "2026-11-30T23:40:02.262985+00:00",
-  "article_count": 138,
+  "generated_at": "2026-12-01T15:51:23.998478+00:00",
+  "article_count": 140,
   "articles": [
+    {
+      "id": "em-3b2948037d",
+      "title": "Investigando os relatos de abdução e contatos insólitos na Europa Central",
+      "excerpt": "Uma análise detalhada sobre registros históricos e modernos de supostas abduções e encontros ufológicos em regiões de língua alemã.",
+      "category": "ufologia",
+      "category_label": "Ufologia",
+      "published_at": "2026-11-30T16:16:08+00:00",
+      "generated_at": "2026-12-01T15:48:37.146747+00:00",
+      "source_name": "Enigma Mundi",
+      "primary_source_name": "Fenomenum Brasil",
+      "source_url": "https://fenomenum.com.br/um-olhar-sobre-casos-de-abducao-na-alemanha/",
+      "url": "https://fenomenum.com.br/um-olhar-sobre-casos-de-abducao-na-alemanha/",
+      "path": "artigos/investigando-os-relatos-de-abdução-e-contatos-insólitos-na-e-3b2948037d.html",
+      "status": "published",
+      "post_type": "original_article",
+      "image_url": "https://fenomenum.com.br/wp-content/uploads/2025/06/etico.jpg",
+      "image_source_url": "https://fenomenum.com.br/um-olhar-sobre-casos-de-abducao-na-alemanha/",
+      "image_alt": "Investigando os relatos de abdução e contatos insólitos na Europa Central",
+      "tags": [
+        "ufologia",
+        "alemanha",
+        "abducao",
+        "misterios",
+        "historia"
+      ]
+    },
+    {
+      "id": "em-6a0d942538",
+      "title": "A Reação do Ecossistema Conspiratório à Condenação de Russell Brand",
+      "excerpt": "Analise como o universo das teorias da conspiração reagiu juridicamente e narrativamente após a condenação judicial do influenciador Russell Brand.",
+      "category": "conspiracoes",
+      "category_label": "Teorias da conspiração",
+      "published_at": "2026-11-30T10:00:00+00:00",
+      "generated_at": "2026-12-01T15:51:06.377604+00:00",
+      "source_name": "Enigma Mundi",
+      "primary_source_name": "The Skeptic",
+      "source_url": "https://www.skeptic.org.uk/2026/11/russell-brand-how-the-conspiracy-theory-ecosystem-responded-to-the-conviction-of-their-star/",
+      "url": "https://www.skeptic.org.uk/2026/11/russell-brand-how-the-conspiracy-theory-ecosystem-responded-to-the-conviction-of-their-star/",
+      "path": "artigos/a-reação-do-ecossistema-conspiratório-à-condenação-de-russel-6a0d942538.html",
+      "status": "published",
+      "post_type": "original_article",
+      "image_url": "https://www.skeptic.org.uk/wp-content/uploads/2026/11/image-2.png",
+      "image_source_url": "https://www.skeptic.org.uk/2026/11/russell-brand-how-the-conspiracy-theory-ecosystem-responded-to-the-conviction-of-their-star/",
+      "image_alt": "A Reação do Ecossistema Conspiratório à Condenação de Russell Brand",
+      "tags": [
+        "Russell Brand",
+        "teorias da conspiração",
+        "The Skeptic",
+        "desinformação",
+        "redes sociais"
+      ]
+    },
     {
       "id": "em-16aec2d6de",
       "title": "Documentos oficiais revelam registros históricos sobre pegadas do Pé-Grande",
