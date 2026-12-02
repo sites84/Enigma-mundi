@@ -1,8 +1,34 @@
 {
   "version": 1,
-  "generated_at": "2026-12-01T15:51:23.998478+00:00",
-  "article_count": 140,
+  "generated_at": "2026-12-02T13:51:03.331410+00:00",
+  "article_count": 143,
   "articles": [
+    {
+      "id": "em-d9d81a3c8c",
+      "title": "Escolas inglesas debatem o combate a teorias da conspiração online",
+      "excerpt": "Proposta de reforma curricular na Inglaterra sugere o ensino de letramento midiático para ajudar crianças a identificar falsas informações nas redes sociais.",
+      "category": "fact_checking",
+      "category_label": "Investigação e checagem",
+      "published_at": "2026-12-01T19:28:45+00:00",
+      "generated_at": "2026-12-02T13:50:39.232937+00:00",
+      "source_name": "Enigma Mundi",
+      "primary_source_name": "The Guardian — Space",
+      "source_url": "https://www.theguardian.com/education/2026/dec/01/how-primary-schools-could-teach-children-to-spot-online-conspiracy-theories",
+      "url": "https://www.theguardian.com/education/2026/dec/01/how-primary-schools-could-teach-children-to-spot-online-conspiracy-theories",
+      "path": "artigos/escolas-inglesas-debatem-o-combate-a-teorias-da-conspiração--d9d81a3c8c.html",
+      "status": "published",
+      "post_type": "original_article",
+      "image_url": "https://i.guim.co.uk/img/media/02fbe668ac68824025325807fc54e37ef2b72d9a/682_0_6829_5464/master/6829.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ca1cb30f7d32ac37e7c0daffda6519da",
+      "image_source_url": "https://www.theguardian.com/education/2026/dec/01/how-primary-schools-could-teach-children-to-spot-online-conspiracy-theories",
+      "image_alt": "Escolas inglesas debatem o combate a teorias da conspiração online",
+      "tags": [
+        "educacao",
+        "desinformacao",
+        "redes_sociais",
+        "inglaterra",
+        "conspiracao"
+      ]
+    },
     {
       "id": "em-3b2948037d",
       "title": "Investigando os relatos de abdução e contatos insólitos na Europa Central",
@@ -27,6 +53,33 @@
         "abducao",
         "misterios",
         "historia"
+      ]
+    },
+    {
+      "id": "em-cf04315e3d",
+      "title": "O mistério da suposta abdução em Estocolmo durante a onda de OVNIs de 1974",
+      "excerpt": "Homem desaparece na Suécia em 1974, retorna com queimaduras e relata sob hipnose ter sido levado por quatro entidades não humanas.",
+      "category": "misterios",
+      "category_label": "Mistérios",
+      "published_at": "2026-11-30T15:40:45+00:00",
+      "generated_at": "2026-12-02T13:46:55.270825+00:00",
+      "source_name": "Enigma Mundi",
+      "primary_source_name": "Fenomenum Brasil",
+      "source_url": "https://fenomenum.com.br/um-caso-de-abducao-na-suecia",
+      "url": "https://fenomenum.com.br/um-caso-de-abducao-na-suecia",
+      "path": "artigos/o-mistério-da-suposta-abdução-em-estocolmo-durante-a-onda-de-cf04315e3d.html",
+      "status": "published",
+      "post_type": "original_article",
+      "image_url": "https://fenomenum.com.br/wp-content/uploads/2025/06/etico.jpg",
+      "image_source_url": "https://fenomenum.com.br/um-caso-de-abducao-na-suecia",
+      "image_alt": "O mistério da suposta abdução em Estocolmo durante a onda de OVNIs de 1974",
+      "tags": [
+        "abdução",
+        "ovnis",
+        "suecia",
+        "estocolmo",
+        "hipnose",
+        "misterios"
       ]
     },
     {
@@ -131,6 +184,32 @@
         "Desinformação",
         "Mídia",
         "Fact-checking"
+      ]
+    },
+    {
+      "id": "em-8878f01d15",
+      "title": "Inteligência artificial é testada para combater teorias da conspiração em tempo real",
+      "excerpt": "Pesquisadores avaliaram o uso de um chatbot para desmentir teorias da conspiração recém-surgidas após crises políticas de grande repercussão.",
+      "category": "fact_checking",
+      "category_label": "Investigação e checagem",
+      "published_at": "2026-11-24T19:20:01+00:00",
+      "generated_at": "2026-12-02T13:51:02.330939+00:00",
+      "source_name": "Enigma Mundi",
+      "primary_source_name": "Phys.org — Space",
+      "source_url": "https://phys.org/news/2026-11-debunkbot-quash-emerging-conspiracy-theories.html",
+      "url": "https://phys.org/news/2026-11-debunkbot-quash-emerging-conspiracy-theories.html",
+      "path": "artigos/inteligência-artificial-é-testada-para-combater-teorias-da-c-8878f01d15.html",
+      "status": "published",
+      "post_type": "original_article",
+      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/illustration-of-chat-b.jpg",
+      "image_source_url": "https://phys.org/news/2026-11-debunkbot-quash-emerging-conspiracy-theories.html",
+      "image_alt": "Inteligência artificial é testada para combater teorias da conspiração em tempo real",
+      "tags": [
+        "inteligencia artificial",
+        "teorias da conspiracao",
+        "fact checking",
+        "pesquisa cientifica",
+        "desinformacao"
       ]
     },
     {
