@@ -1,29 +1,25 @@
 {
-  "updated_at": "2026-12-02T13:51:03.333928+00:00",
+  "updated_at": "2026-12-03T16:31:04.139934+00:00",
   "provider": "gemini",
   "model": "gemini-3.5-flash-lite",
-  "existing_articles": 143,
+  "existing_articles": 146,
   "generated_this_run": 3,
   "status": "completed",
   "errors": [
     {
-      "url": "https://www.unexplained-mysteries.com/news/400229/latest-ufo-files-release-refers-to-bunker-for-storing-exotic-materials",
-      "error": "Unexplained Mysteries: The read operation timed out"
+      "url": "https://inexplicata.blogspot.com/2026/11/argentina-alleged-ufos-spotted-hovering_0194104768.html",
+      "error": "Inexplicata — Journal of Hispanic Ufology: Título/resumo gerado não comprova aderência ao escopo do Enigma Mundi; artigo descartado"
     },
     {
-      "url": "https://www.conspiracywatch.info/en/the-conspiracy-sphere-live-with-rudy-reichstadt",
+      "url": "https://ufo.com.br/experiencias-de-abducao-e-visitas-de-dormitorio",
+      "error": "Revista UFO Brasil: Título/resumo gerado não comprova aderência ao escopo do Enigma Mundi; artigo descartado"
+    },
+    {
+      "url": "https://www.conspiracywatch.info/en/nothing-they-said-made-sense-down-the-rabbit-hole-with-britains-sovereign-citizens",
       "error": "Conspiracy Watch: The read operation timed out"
-    },
-    {
-      "url": "https://inexplicata.blogspot.com/2026/10/1973-ufo-flap-william-rosario-photo.html",
-      "error": "Inexplicata — Journal of Hispanic Ufology: The read operation timed out"
-    },
-    {
-      "url": "https://www.boatos.org/mundo/jovem-levitou-e-foi-arremessada-por-forca-sobrenatural-em-sala.html",
-      "error": "Boatos.org: The read operation timed out"
     }
   ],
   "candidate_count": 83,
-  "attempted_this_run": 7,
+  "attempted_this_run": 6,
   "message": "Geração automática ativa: até 3 artigo(s) por execução; no máximo uma tentativa por fonte em cada execução para diversificar os candidatos quando há bloqueios."
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-02T13:51:03.331410+00:00",
-  "article_count": 143,
+  "generated_at": "2026-12-03T16:31:04.136549+00:00",
+  "article_count": 146,
   "articles": [
     {
       "id": "em-d9d81a3c8c",
@@ -132,6 +132,32 @@
         "Serviço Florestal",
         "Mistérios",
         "Arquivos Oficiais"
+      ]
+    },
+    {
+      "id": "em-1c768858ba",
+      "title": "Falhas tecnológicas em série geram debate na comunidade ufológica",
+      "excerpt": "Uma sequência de pane em sistemas críticos dos Estados Unidos levanta questionamentos de pesquisadores da MUFON sobre possíveis interferências de OVNIs.",
+      "category": "ufologia",
+      "category_label": "Ufologia",
+      "published_at": "2026-11-29T03:13:27+00:00",
+      "generated_at": "2026-12-03T16:28:08.468489+00:00",
+      "source_name": "Enigma Mundi",
+      "primary_source_name": "MUFON UFO News",
+      "source_url": "https://mufon.com/2026/11/29/mufon-presents-tech-troubles-are-novembers-outages-linked-to-ufos-2027/",
+      "url": "https://mufon.com/2026/11/29/mufon-presents-tech-troubles-are-novembers-outages-linked-to-ufos-2027/",
+      "path": "artigos/falhas-tecnológicas-em-série-geram-debate-na-comunidade-ufol-1c768858ba.html",
+      "status": "published",
+      "post_type": "original_article",
+      "image_url": "https://mufon.com/wp-content/uploads/2026/11/TechTroublesThumbnail-1-1.jpg",
+      "image_source_url": "https://mufon.com/2026/11/29/mufon-presents-tech-troubles-are-novembers-outages-linked-to-ufos-2027/",
+      "image_alt": "Falhas tecnológicas em série geram debate na comunidade ufológica",
+      "tags": [
+        "MUFON",
+        "UFO",
+        "UAP",
+        "Tecnologia",
+        "Skinwalker Ranch"
       ]
     },
     {
@@ -417,6 +443,58 @@
         "Ufologia",
         "OVNI",
         "Fenômenos Incomuns"
+      ]
+    },
+    {
+      "id": "em-817c7133f6",
+      "title": "Investigação resgata relato de pouso de OVNI e paralisia coletiva em Madagascar",
+      "excerpt": "Em 1967, legionários franceses relataram a aterragem de um objeto metálico oval em Madagascar, sofrendo paralisia temporária e um misterioso lapso temporal.",
+      "category": "ufologia",
+      "category_label": "Ufologia",
+      "published_at": "2026-11-17T12:16:56+00:00",
+      "generated_at": "2026-12-03T16:29:10.259836+00:00",
+      "source_name": "Enigma Mundi",
+      "primary_source_name": "Fenomenum Brasil",
+      "source_url": "https://fenomenum.com.br/um-caso-de-pouso-de-ovni-em-madagascar/",
+      "url": "https://fenomenum.com.br/um-caso-de-pouso-de-ovni-em-madagascar/",
+      "path": "artigos/investigação-resgata-relato-de-pouso-de-ovni-e-paralisia-col-817c7133f6.html",
+      "status": "published",
+      "post_type": "original_article",
+      "image_url": "https://fenomenum.com.br/wp-content/uploads/2026/11/FSR1977V-23N-1-1_page-0031.jpg",
+      "image_source_url": "https://fenomenum.com.br/um-caso-de-pouso-de-ovni-em-madagascar/",
+      "image_alt": "Investigação resgata relato de pouso de OVNI e paralisia coletiva em Madagascar",
+      "tags": [
+        "ufologia",
+        "madagascar",
+        "misterio",
+        "legiao estrangeira",
+        "arquivos historicos"
+      ]
+    },
+    {
+      "id": "em-6fcecacfd4",
+      "title": "Novo Observatório Científico Busca Capturar Imagens Diretas de OVNIs",
+      "excerpt": "Cientista lidera projeto de infraestrutura tecnológica avançada para monitorar e registrar fenômenos aéreos anômalos em tempo real.",
+      "category": "ufologia",
+      "category_label": "Ufologia",
+      "published_at": "2026-11-17T10:44:45+00:00",
+      "generated_at": "2026-12-03T16:31:03.136123+00:00",
+      "source_name": "Enigma Mundi",
+      "primary_source_name": "Unexplained Mysteries",
+      "source_url": "https://www.unexplained-mysteries.com/news/400216/avi-loeb-heads-up-plan-for-new-observatory-to-directly-image-ufos",
+      "url": "https://www.unexplained-mysteries.com/news/400216/avi-loeb-heads-up-plan-for-new-observatory-to-directly-image-ufos",
+      "path": "artigos/novo-observatório-científico-busca-capturar-imagens-diretas--6fcecacfd4.html",
+      "status": "published",
+      "post_type": "original_article",
+      "image_url": "https://www.unexplained-mysteries.com/images/news_large/news-hq-ufo-trees-2.jpg",
+      "image_source_url": "https://www.unexplained-mysteries.com/news/400216/avi-loeb-heads-up-plan-for-new-observatory-to-directly-image-ufos",
+      "image_alt": "Novo Observatório Científico Busca Capturar Imagens Diretas de OVNIs",
+      "tags": [
+        "Avi Loeb",
+        "UFO",
+        "UAP",
+        "Astronomia",
+        "Tecnologia"
       ]
     },
     {
