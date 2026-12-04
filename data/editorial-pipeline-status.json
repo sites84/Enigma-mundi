@@ -1,45 +1,29 @@
 {
-  "updated_at": "2026-12-04T09:04:29.598863+00:00",
+  "updated_at": "2026-12-04T17:54:52.077591+00:00",
   "provider": "gemini",
   "model": "gemini-3.5-flash-lite",
-  "existing_articles": 147,
+  "existing_articles": 148,
   "generated_this_run": 1,
-  "status": "completed",
+  "status": "partial_quota_exhausted",
   "errors": [
     {
-      "url": "https://www.unexplained-mysteries.com/news/400229/latest-ufo-files-release-refers-to-bunker-for-storing-exotic-materials",
-      "error": "Unexplained Mysteries: The read operation timed out"
-    },
-    {
-      "url": "https://fenomenum.com.br/os-ovnis-na-peninsula-iberica",
-      "error": "Fenomenum Brasil: The read operation timed out"
-    },
-    {
-      "url": "https://www.conspiracywatch.info/en/the-conspiracy-sphere-live-with-rudy-reichstadt",
-      "error": "Conspiracy Watch: The read operation timed out"
-    },
-    {
-      "url": "https://inexplicata.blogspot.com/2026/10/1973-ufo-flap-william-rosario-photo.html",
+      "url": "https://inexplicata.blogspot.com/2026/11/argentina-alleged-ufos-spotted-hovering_0194104768.html",
       "error": "Inexplicata — Journal of Hispanic Ufology: The read operation timed out"
     },
     {
-      "url": "https://www.globalresearch.ca/xi-trump-putin-meeting-new-world-order-what-was-actually-achieved/5946906",
-      "error": "Global Research Geopolitics: HTTP Error 403: Forbidden"
+      "url": "https://ufo.com.br/experiencias-de-abducao-e-visitas-de-dormitorio",
+      "error": "Revista UFO Brasil: The read operation timed out"
     },
     {
-      "url": "https://www.folklore-society.com/blog/post/folklore-exhibition-at-cambridge-museum",
-      "error": "The Folklore Society UK: Texto da página insuficiente (775 caracteres) e descrição RSS curta (46 caracteres); candidato preservado para próxima execução"
+      "url": "https://fenomenum.com.br/contato-imediato-nas-dolomitas",
+      "error": "Fenomenum Brasil: The read operation timed out"
     },
     {
-      "url": "https://www.theguardian.com/us-news/audio/2026/dec/02/why-trump-is-releasing-classified-files-about-bigfoot-podcast",
-      "error": "The Guardian — Space: Texto da página insuficiente (842 caracteres) e descrição RSS curta (207 caracteres); candidato preservado para próxima execução"
-    },
-    {
-      "url": "https://earthsky.org/human-world/pentagon-uap-files-part-8-radar-track-analysis",
-      "error": "EarthSky: Título/resumo gerado não comprova aderência ao escopo do Enigma Mundi; artigo descartado"
+      "url": "https://www.boatos.org/mundo/jovem-levitou-e-foi-arremessada-por-forca-sobrenatural-em-sala.html",
+      "error": "Boatos.org: QUOTA_EXHAUSTED: API gemini retornou HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/gener"
     }
   ],
-  "candidate_count": 78,
-  "attempted_this_run": 9,
-  "message": "Geração automática ativa: até 3 artigo(s) por execução; no máximo uma tentativa por fonte em cada execução para diversificar os candidatos quando há bloqueios."
+  "candidate_count": 57,
+  "attempted_this_run": 5,
+  "message": "Cota do Gemini atingida; geração interrompida para evitar tentativas inúteis. Reportagens válidas já geradas foram preservadas."
 }
