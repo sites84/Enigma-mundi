@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-03T16:31:04.136549+00:00",
-  "article_count": 146,
+  "generated_at": "2026-12-04T09:04:29.595532+00:00",
+  "article_count": 147,
   "articles": [
     {
       "id": "em-d9d81a3c8c",
@@ -573,6 +573,32 @@
         "Mistérios",
         "Califórnia",
         "Lendas"
+      ]
+    },
+    {
+      "id": "em-292b6333d7",
+      "title": "Vídeo de jovem supostamente arremessada por força invisível em aula é produção de ficção",
+      "excerpt": "Checagem aponta que gravação viral com aparente levitação em sala de aula foi criada como um curtametragem de terror e não registra evento paranormal.",
+      "category": "fact_checking",
+      "category_label": "Investigação e checagem",
+      "published_at": "2026-11-13T19:37:15+00:00",
+      "generated_at": "2026-12-04T09:03:10.450136+00:00",
+      "source_name": "Enigma Mundi",
+      "primary_source_name": "Boatos.org",
+      "source_url": "https://www.boatos.org/espanol/una-joven-levito-y-fue-lanzada-por-una-fuerza-sobrenatural-en-un-aula.html",
+      "url": "https://www.boatos.org/espanol/una-joven-levito-y-fue-lanzada-por-una-fuerza-sobrenatural-en-un-aula.html",
+      "path": "artigos/vídeo-de-jovem-supostamente-arremessada-por-força-invisível--292b6333d7.html",
+      "status": "published",
+      "post_type": "original_article",
+      "image_url": "https://www.boatos.org/wp-content/uploads/2019/07/folder-padrão.jpg",
+      "image_source_url": "https://www.boatos.org/espanol/una-joven-levito-y-fue-lanzada-por-una-fuerza-sobrenatural-en-un-aula.html",
+      "image_alt": "Vídeo de jovem supostamente arremessada por força invisível em aula é produção de ficção",
+      "tags": [
+        "fact checking",
+        "desinformacao",
+        "tiktok",
+        "sobrenatural",
+        "viral"
       ]
     },
     {

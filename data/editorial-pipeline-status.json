@@ -1,25 +1,45 @@
 {
-  "updated_at": "2026-12-03T16:31:04.139934+00:00",
+  "updated_at": "2026-12-04T09:04:29.598863+00:00",
   "provider": "gemini",
   "model": "gemini-3.5-flash-lite",
-  "existing_articles": 146,
-  "generated_this_run": 3,
+  "existing_articles": 147,
+  "generated_this_run": 1,
   "status": "completed",
   "errors": [
     {
-      "url": "https://inexplicata.blogspot.com/2026/11/argentina-alleged-ufos-spotted-hovering_0194104768.html",
-      "error": "Inexplicata — Journal of Hispanic Ufology: Título/resumo gerado não comprova aderência ao escopo do Enigma Mundi; artigo descartado"
+      "url": "https://www.unexplained-mysteries.com/news/400229/latest-ufo-files-release-refers-to-bunker-for-storing-exotic-materials",
+      "error": "Unexplained Mysteries: The read operation timed out"
     },
     {
-      "url": "https://ufo.com.br/experiencias-de-abducao-e-visitas-de-dormitorio",
-      "error": "Revista UFO Brasil: Título/resumo gerado não comprova aderência ao escopo do Enigma Mundi; artigo descartado"
+      "url": "https://fenomenum.com.br/os-ovnis-na-peninsula-iberica",
+      "error": "Fenomenum Brasil: The read operation timed out"
     },
     {
-      "url": "https://www.conspiracywatch.info/en/nothing-they-said-made-sense-down-the-rabbit-hole-with-britains-sovereign-citizens",
+      "url": "https://www.conspiracywatch.info/en/the-conspiracy-sphere-live-with-rudy-reichstadt",
       "error": "Conspiracy Watch: The read operation timed out"
+    },
+    {
+      "url": "https://inexplicata.blogspot.com/2026/10/1973-ufo-flap-william-rosario-photo.html",
+      "error": "Inexplicata — Journal of Hispanic Ufology: The read operation timed out"
+    },
+    {
+      "url": "https://www.globalresearch.ca/xi-trump-putin-meeting-new-world-order-what-was-actually-achieved/5946906",
+      "error": "Global Research Geopolitics: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://www.folklore-society.com/blog/post/folklore-exhibition-at-cambridge-museum",
+      "error": "The Folklore Society UK: Texto da página insuficiente (775 caracteres) e descrição RSS curta (46 caracteres); candidato preservado para próxima execução"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/audio/2026/dec/02/why-trump-is-releasing-classified-files-about-bigfoot-podcast",
+      "error": "The Guardian — Space: Texto da página insuficiente (842 caracteres) e descrição RSS curta (207 caracteres); candidato preservado para próxima execução"
+    },
+    {
+      "url": "https://earthsky.org/human-world/pentagon-uap-files-part-8-radar-track-analysis",
+      "error": "EarthSky: Título/resumo gerado não comprova aderência ao escopo do Enigma Mundi; artigo descartado"
     }
   ],
-  "candidate_count": 83,
-  "attempted_this_run": 6,
+  "candidate_count": 78,
+  "attempted_this_run": 9,
   "message": "Geração automática ativa: até 3 artigo(s) por execução; no máximo uma tentativa por fonte em cada execução para diversificar os candidatos quando há bloqueios."
 }
