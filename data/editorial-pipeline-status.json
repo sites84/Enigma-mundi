@@ -1,29 +1,17 @@
 {
-  "updated_at": "2026-12-04T17:54:52.077591+00:00",
+  "updated_at": "2026-12-05T00:50:41.052726+00:00",
   "provider": "gemini",
-  "model": "gemini-3.5-flash-lite",
+  "model": "gemini-3.8-flash",
   "existing_articles": 148,
-  "generated_this_run": 1,
-  "status": "partial_quota_exhausted",
+  "generated_this_run": 0,
+  "status": "quota_exhausted",
   "errors": [
     {
-      "url": "https://inexplicata.blogspot.com/2026/11/argentina-alleged-ufos-spotted-hovering_0194104768.html",
-      "error": "Inexplicata — Journal of Hispanic Ufology: The read operation timed out"
-    },
-    {
-      "url": "https://ufo.com.br/experiencias-de-abducao-e-visitas-de-dormitorio",
-      "error": "Revista UFO Brasil: The read operation timed out"
-    },
-    {
-      "url": "https://fenomenum.com.br/contato-imediato-nas-dolomitas",
-      "error": "Fenomenum Brasil: The read operation timed out"
-    },
-    {
-      "url": "https://www.boatos.org/mundo/jovem-levitou-e-foi-arremessada-por-forca-sobrenatural-em-sala.html",
-      "error": "Boatos.org: QUOTA_EXHAUSTED: API gemini retornou HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/gener"
+      "url": "https://www.unexplained-mysteries.com/news/400229/latest-ufo-files-release-refers-to-bunker-for-storing-exotic-materials",
+      "error": "Unexplained Mysteries: QUOTA_EXHAUSTED: API gemini retornou HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/gener"
     }
   ],
-  "candidate_count": 57,
-  "attempted_this_run": 5,
+  "candidate_count": 69,
+  "attempted_this_run": 1,
   "message": "Cota do Gemini atingida; geração interrompida para evitar tentativas inúteis. Reportagens válidas já geradas foram preservadas."
 }
