@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T16:37:01.080514+00:00",
+  "updated_at": "2026-12-06T23:00:38.655509+00:00",
   "provider": "gemini",
   "model": "gemini-3.8-flash",
   "existing_articles": 149,
@@ -7,43 +7,43 @@
   "status": "errors",
   "errors": [
     {
-      "url": "https://inexplicata.blogspot.com/2026/11/argentina-alleged-ufos-spotted-hovering_0194104768.html",
-      "error": "Inexplicata — Journal of Hispanic Ufology: HTTP Error 429: Too Many Requests"
-    },
-    {
-      "url": "https://ufo.com.br/experiencias-de-abducao-e-visitas-de-dormitorio",
-      "error": "Revista UFO Brasil: The read operation timed out"
-    },
-    {
-      "url": "https://fenomenum.com.br/os-ovnis-na-peninsula-iberica",
-      "error": "Fenomenum Brasil: The read operation timed out"
-    },
-    {
-      "url": "https://www.unexplained-mysteries.com/news/400197/pilots-spot-pill-shaped-ufo-hovering-near-their-plane-over-ohio",
+      "url": "https://www.unexplained-mysteries.com/news/400229/latest-ufo-files-release-refers-to-bunker-for-storing-exotic-materials",
       "error": "Unexplained Mysteries: The read operation timed out"
     },
     {
-      "url": "https://www.globalresearch.ca/xi-trump-putin-meeting-new-world-order-what-was-actually-achieved/5946906",
-      "error": "Global Research Geopolitics: HTTP Error 403: Forbidden"
+      "url": "https://fenomenum.com.br/contato-imediato-nas-dolomitas",
+      "error": "Fenomenum Brasil: The read operation timed out"
     },
     {
-      "url": "https://www.boatos.org/mundo/jovem-levitou-e-foi-arremessada-por-forca-sobrenatural-em-sala.html",
-      "error": "Boatos.org: The read operation timed out"
+      "url": "https://inexplicata.blogspot.com/2026/10/1973-ufo-flap-william-rosario-photo.html",
+      "error": "Inexplicata — Journal of Hispanic Ufology: The read operation timed out"
     },
     {
-      "url": "https://www.folklore-society.com/blog/post/folklore-exhibition-at-cambridge-museum",
-      "error": "The Folklore Society UK: Texto da página insuficiente (775 caracteres) e descrição RSS curta (46 caracteres); candidato preservado para próxima execução"
+      "url": "https://www.theguardian.com/us-news/2026/nov/30/jfk-cia-lee-harvey-oswald-cover-up-report",
+      "error": "The Guardian — Space: The read operation timed out"
     },
     {
-      "url": "https://www.theguardian.com/us-news/audio/2026/dec/02/why-trump-is-releasing-classified-files-about-bigfoot-podcast",
-      "error": "The Guardian — Space: Texto da página insuficiente (842 caracteres) e descrição RSS curta (207 caracteres); candidato preservado para próxima execução"
-    },
-    {
-      "url": "https://earthsky.org/human-world/pentagon-uap-files-part-8-radar-track-analysis",
+      "url": "https://earthsky.org/human-world/6th-batch-of-pentagon-uap-files-ufos-pursue",
       "error": "EarthSky: The read operation timed out"
+    },
+    {
+      "url": "https://www.snopes.com/fact-check/bigfoot-files-government",
+      "error": "Snopes Urban Legends: The read operation timed out"
+    },
+    {
+      "url": "https://www.conspiracywatch.info/merci-pour-laudit.html",
+      "error": "Conspiracy Watch: The read operation timed out"
+    },
+    {
+      "url": "https://mufon.com/2026/11/29/21169",
+      "error": "MUFON UFO News: The read operation timed out"
+    },
+    {
+      "url": "https://ufo.com.br/justica-condena-pecuarista-a-pagar-r-200-mil-por-destruir-geoglifo-arqueologico-no-acre",
+      "error": "Revista UFO Brasil: The read operation timed out"
     }
   ],
-  "candidate_count": 68,
+  "candidate_count": 62,
   "attempted_this_run": 9,
   "message": "Geração automática ativa: até 3 artigo(s) por execução; no máximo uma tentativa por fonte em cada execução para diversificar os candidatos quando há bloqueios."
 }
