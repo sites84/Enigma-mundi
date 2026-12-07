@@ -1,8 +1,34 @@
 {
   "version": 1,
-  "generated_at": "2026-12-07T04:12:27.200806+00:00",
-  "article_count": 149,
+  "generated_at": "2026-12-07T16:06:41.649557+00:00",
+  "article_count": 152,
   "articles": [
+    {
+      "id": "em-b6bda4a271",
+      "title": "Biólogo defende investigação científica sobre a existência do Pé Grande",
+      "excerpt": "Mesmo após a divulgação de arquivos oficiais escassos nos Estados Unidos, um biólogo aposentado defende a busca científica rigorosa pelo lendário Sasquatch.",
+      "category": "criptozoologia_lendas",
+      "category_label": "Lendas e fenômenos incomuns",
+      "published_at": "2026-12-07T11:02:20+00:00",
+      "generated_at": "2026-12-07T16:04:11.306425+00:00",
+      "source_name": "Enigma Mundi",
+      "primary_source_name": "Unexplained Mysteries",
+      "source_url": "https://www.unexplained-mysteries.com/news/400236/is-bigfoot-still-out-there-one-biologist-certainly-seems-to-think-so",
+      "url": "https://www.unexplained-mysteries.com/news/400236/is-bigfoot-still-out-there-one-biologist-certainly-seems-to-think-so",
+      "path": "artigos/biólogo-defende-investigação-científica-sobre-a-existência-d-b6bda4a271.html",
+      "status": "published",
+      "post_type": "original_article",
+      "image_url": "https://www.unexplained-mysteries.com/images/news_large/news-hq-bigfoot-anim.jpg",
+      "image_source_url": "https://www.unexplained-mysteries.com/news/400236/is-bigfoot-still-out-there-one-biologist-certainly-seems-to-think-so",
+      "image_alt": "Biólogo defende investigação científica sobre a existência do Pé Grande",
+      "tags": [
+        "pe_grande",
+        "sasquatch",
+        "criptozoologia",
+        "john_mionczynski",
+        "arquivos_desclassificados"
+      ]
+    },
     {
       "id": "em-e353388596",
       "title": "Governo dos EUA divulga arquivos confidenciais sobre supostos avistamentos do Pé-Grande",
@@ -106,6 +132,33 @@
         "estocolmo",
         "hipnose",
         "misterios"
+      ]
+    },
+    {
+      "id": "em-df6ad4c197",
+      "title": "Novo relatório do Congresso acusa CIA de acobertamento histórico no caso JFK",
+      "excerpt": "Investigação parlamentar revela que a CIA monitorava Lee Harvey Oswald e ocultou informações cruciais após o assassinato do presidente John F. Kennedy em 1963.",
+      "category": "arquivos_oficiais",
+      "category_label": "Arquivos oficiais",
+      "published_at": "2026-11-30T11:01:00+00:00",
+      "generated_at": "2026-12-07T16:06:40.649007+00:00",
+      "source_name": "Enigma Mundi",
+      "primary_source_name": "The Guardian — Space",
+      "source_url": "https://www.theguardian.com/us-news/2026/nov/30/jfk-cia-lee-harvey-oswald-cover-up-report",
+      "url": "https://www.theguardian.com/us-news/2026/nov/30/jfk-cia-lee-harvey-oswald-cover-up-report",
+      "path": "artigos/novo-relatório-do-congresso-acusa-cia-de-acobertamento-histó-df6ad4c197.html",
+      "status": "published",
+      "post_type": "original_article",
+      "image_url": "https://i.guim.co.uk/img/media/2efc214dcb247af206042474432674c75f044636/0_0_3604_2883/master/3604.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=653fc508f3e0a630ea78598f5749d1a3",
+      "image_source_url": "https://www.theguardian.com/us-news/2026/nov/30/jfk-cia-lee-harvey-oswald-cover-up-report",
+      "image_alt": "Novo relatório do Congresso acusa CIA de acobertamento histórico no caso JFK",
+      "tags": [
+        "JFK",
+        "CIA",
+        "Lee Harvey Oswald",
+        "Conspiração",
+        "Arquivos Oficiais",
+        "História"
       ]
     },
     {
@@ -1146,6 +1199,32 @@
         "WAR.GOV/UFO",
         "Documentos Desclassificados",
         "Fenômenos Anômalos"
+      ]
+    },
+    {
+      "id": "em-478e77b9c9",
+      "title": "Registro de 1973 em Porto Rico detalha foto de OVNI em Mayagüez",
+      "excerpt": "Em 1973, um fotógrafo profissional registrou um objeto voador não identificado sobre o campus universitário em Mayagüez, desencadeando relatos de avistamentos em Porto Rico.",
+      "category": "ufologia",
+      "category_label": "Ufologia",
+      "published_at": "2026-10-23T17:03:07+00:00",
+      "generated_at": "2026-12-07T16:06:08.500589+00:00",
+      "source_name": "Enigma Mundi",
+      "primary_source_name": "Inexplicata — Journal of Hispanic Ufology",
+      "source_url": "https://inexplicata.blogspot.com/2026/10/1973-ufo-flap-william-rosario-photo.html",
+      "url": "https://inexplicata.blogspot.com/2026/10/1973-ufo-flap-william-rosario-photo.html",
+      "path": "artigos/registro-de-1973-em-porto-rico-detalha-foto-de-ovni-em-mayag-478e77b9c9.html",
+      "status": "published",
+      "post_type": "original_article",
+      "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjsgQbZxzZMJ4JVIzmDamkDbY6qQljZndgN8lfftdMMEUqhKQ3HiMudxXa3o7MgsnlLN4v00n62cvAzCer9U9HMnjEg7jdK0gqq3S958e6K23pnFud2aHmpBw2HjnSQLdn7S3LuK8zzk-DJKpA9RquYoLuxJGE07VB6tsZK8IRmJPv6Gk7roE4K/s320/1973%20William%20Rosario%20UFO%20Mayaguez%20PR%20with%20Text.JPG",
+      "image_source_url": "https://inexplicata.blogspot.com/2026/10/1973-ufo-flap-william-rosario-photo.html",
+      "image_alt": "Registro de 1973 em Porto Rico detalha foto de OVNI em Mayagüez",
+      "tags": [
+        "ufologia",
+        "porto rico",
+        "mayaguez",
+        "fotografia",
+        "arquivos historicos"
       ]
     },
     {
