@@ -1,17 +1,25 @@
 {
-  "updated_at": "2026-12-07T16:06:41.653160+00:00",
+  "updated_at": "2026-12-08T04:56:52.855632+00:00",
   "provider": "gemini",
   "model": "gemini-3.5-flash-lite",
-  "existing_articles": 152,
-  "generated_this_run": 3,
-  "status": "completed",
+  "existing_articles": 153,
+  "generated_this_run": 1,
+  "status": "partial_quota_exhausted",
   "errors": [
     {
-      "url": "https://fenomenum.com.br/contato-imediato-nas-dolomitas",
-      "error": "Fenomenum Brasil: Título/resumo gerado não comprova aderência ao escopo do Enigma Mundi; artigo descartado"
+      "url": "https://www.unexplained-mysteries.com/news/400229/latest-ufo-files-release-refers-to-bunker-for-storing-exotic-materials",
+      "error": "Unexplained Mysteries: Título/resumo gerado não comprova aderência ao escopo do Enigma Mundi; artigo descartado"
+    },
+    {
+      "url": "https://inexplicata.blogspot.com/2026/11/argentina-alleged-ufos-spotted-hovering_0194104768.html",
+      "error": "Inexplicata — Journal of Hispanic Ufology: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://ufo.com.br/experiencias-de-abducao-e-visitas-de-dormitorio",
+      "error": "Revista UFO Brasil: QUOTA_EXHAUSTED: API gemini retornou HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/gener"
     }
   ],
-  "candidate_count": 63,
+  "candidate_count": 69,
   "attempted_this_run": 4,
-  "message": "Geração automática ativa: até 3 artigo(s) por execução; no máximo uma tentativa por fonte em cada execução para diversificar os candidatos quando há bloqueios."
+  "message": "Cota do Gemini atingida; geração interrompida para evitar tentativas inúteis. Reportagens válidas já geradas foram preservadas."
 }

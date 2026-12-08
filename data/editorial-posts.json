@@ -1,8 +1,34 @@
 {
   "version": 1,
-  "generated_at": "2026-12-07T16:06:41.649557+00:00",
-  "article_count": 152,
+  "generated_at": "2026-12-08T04:56:52.852358+00:00",
+  "article_count": 153,
   "articles": [
+    {
+      "id": "em-66c969d700",
+      "title": "Investigação histórica examina relação entre OVNIs e acidentes aéreos",
+      "excerpt": "Análise detalhada revisa registros militares de tragédias aéreas ocorridas entre as décadas de 1950 e 1960 associadas a objetos não identificados.",
+      "category": "arquivos_oficiais",
+      "category_label": "Arquivos oficiais",
+      "published_at": "2026-12-07T15:40:03+00:00",
+      "generated_at": "2026-12-08T04:56:34.386594+00:00",
+      "source_name": "Enigma Mundi",
+      "primary_source_name": "Fenomenum Brasil",
+      "source_url": "https://fenomenum.com.br/sobre-ovnis-e-acidentes-aereos/",
+      "url": "https://fenomenum.com.br/sobre-ovnis-e-acidentes-aereos/",
+      "path": "artigos/investigação-histórica-examina-relação-entre-ovnis-e-acident-66c969d700.html",
+      "status": "published",
+      "post_type": "original_article",
+      "image_url": "https://fenomenum.com.br/wp-content/uploads/2026/12/mustang.jpg",
+      "image_source_url": "https://fenomenum.com.br/sobre-ovnis-e-acidentes-aereos/",
+      "image_alt": "Investigação histórica examina relação entre OVNIs e acidentes aéreos",
+      "tags": [
+        "ufologia",
+        "arquivos_oficiais",
+        "misterios",
+        "acidentes_aereos",
+        "historia"
+      ]
+    },
     {
       "id": "em-b6bda4a271",
       "title": "Biólogo defende investigação científica sobre a existência do Pé Grande",
