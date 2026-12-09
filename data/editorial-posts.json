@@ -1,8 +1,34 @@
 {
   "version": 1,
-  "generated_at": "2026-12-09T02:05:15.939543+00:00",
-  "article_count": 153,
+  "generated_at": "2026-12-09T14:43:48.635022+00:00",
+  "article_count": 154,
   "articles": [
+    {
+      "id": "em-c3a4d67b0e",
+      "title": "A psicologia das crenças conspiratórias e os mitos modernos",
+      "excerpt": "Especialistas discutem dados empíricos sobre a disseminação de teorias da conspiração, erros metodológicos e perfis políticos.",
+      "category": "conspiracoes",
+      "category_label": "Teorias da conspiração",
+      "published_at": "2026-12-07T22:45:32+00:00",
+      "generated_at": "2026-12-09T14:43:46.383651+00:00",
+      "source_name": "Enigma Mundi",
+      "primary_source_name": "Skeptic Magazine",
+      "source_url": "https://www.skeptic.com/article/psychology-of-conspiracy-beliefs/",
+      "url": "https://www.skeptic.com/article/psychology-of-conspiracy-beliefs/",
+      "path": "artigos/a-psicologia-das-crenças-conspiratórias-e-os-mitos-modernos-c3a4d67b0e.html",
+      "status": "published",
+      "post_type": "original_article",
+      "image_url": "https://storage.ghost.io/c/36/db/36db2d53-b96a-4b7f-9ea6-1e48a1d7715e/content/images/2026/11/two-ways-to-be-wrong-conspiracy-beliefs.webp",
+      "image_source_url": "https://www.skeptic.com/article/psychology-of-conspiracy-beliefs/",
+      "image_alt": "A psicologia das crenças conspiratórias e os mitos modernos",
+      "tags": [
+        "psicologia",
+        "conspiração",
+        "ciência",
+        "comportamento",
+        "pesquisa"
+      ]
+    },
     {
       "id": "em-66c969d700",
       "title": "Investigação histórica examina relação entre OVNIs e acidentes aéreos",
