@@ -1,8 +1,34 @@
 {
   "version": 1,
-  "generated_at": "2026-12-10T05:38:29.520641+00:00",
-  "article_count": 154,
+  "generated_at": "2026-12-10T21:23:07.363862+00:00",
+  "article_count": 155,
   "articles": [
+    {
+      "id": "em-f082b034fc",
+      "title": "Legado de John Widdowson marca transformação dos estudos de folclore e dialetos no Reino Unido",
+      "excerpt": "Falecimento do pesquisador John Widdowson encerra ciclo histórico na documentação das tradições orais e dos dialetos entre o Reino Unido e o Canadá.",
+      "category": "misterios",
+      "category_label": "Mistérios",
+      "published_at": "2026-12-10T13:00:00+00:00",
+      "generated_at": "2026-12-10T21:22:36.498763+00:00",
+      "source_name": "Enigma Mundi",
+      "primary_source_name": "The Folklore Society UK",
+      "source_url": "https://www.folklore-society.com/blog/post/john-widdowson-1935-2026/",
+      "url": "https://www.folklore-society.com/blog/post/john-widdowson-1935-2026/",
+      "path": "artigos/legado-de-john-widdowson-marca-transformação-dos-estudos-de--f082b034fc.html",
+      "status": "published",
+      "post_type": "original_article",
+      "image_url": "https://www.folklore-society.com/images/john2004.jpg",
+      "image_source_url": "https://www.folklore-society.com/blog/post/john-widdowson-1935-2026/",
+      "image_alt": "Legado de John Widdowson marca transformação dos estudos de folclore e dialetos no Reino Unido",
+      "tags": [
+        "folclore britanico",
+        "john widdowson",
+        "historia oral",
+        "the folklore society",
+        "arquivos historicos"
+      ]
+    },
     {
       "id": "em-c3a4d67b0e",
       "title": "A psicologia das crenças conspiratórias e os mitos modernos",

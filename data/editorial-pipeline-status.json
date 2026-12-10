@@ -1,25 +1,45 @@
 {
-  "updated_at": "2026-12-10T05:38:29.525280+00:00",
+  "updated_at": "2026-12-10T21:23:07.367151+00:00",
   "provider": "gemini",
   "model": "gemini-3.8-flash",
-  "existing_articles": 154,
-  "generated_this_run": 0,
-  "status": "quota_exhausted",
+  "existing_articles": 155,
+  "generated_this_run": 1,
+  "status": "completed",
   "errors": [
     {
-      "url": "https://www.conspiracywatch.info/en/will-the-haters-ever-give-brigitte-macron-a-break",
+      "url": "https://mufon.com/2026/12/09/uap-check-weekly-news-review",
+      "error": "MUFON UFO News: The read operation timed out"
+    },
+    {
+      "url": "https://www.unexplained-mysteries.com/news/400237/new-experiment-tries-to-find-out-if-a-building-can-be-haunted-by-its-past",
+      "error": "Unexplained Mysteries: Título/resumo gerado não comprova aderência ao escopo do Enigma Mundi; artigo descartado"
+    },
+    {
+      "url": "https://www.conspiracywatch.info/en/conspiracy-peddlers-smear-gisele-pelicot-as-a-participant-and-her-mass-rape-case-as-a-vast-hoax",
       "error": "Conspiracy Watch: The read operation timed out"
     },
     {
-      "url": "https://inexplicata.blogspot.com/2026/11/argentina-alleged-ufos-spotted-hovering_0194104768.html",
+      "url": "https://fenomenum.com.br/ovni-bloqueou-estrada-na-noruega-em-encontro-a-curta-distancia",
+      "error": "Fenomenum Brasil: Título/resumo gerado não comprova aderência ao escopo do Enigma Mundi; artigo descartado"
+    },
+    {
+      "url": "https://ufo.com.br/experiencias-de-abducao-e-visitas-de-dormitorio",
+      "error": "Revista UFO Brasil: The read operation timed out"
+    },
+    {
+      "url": "https://inexplicata.blogspot.com/2026/10/argentina-multidisciplinary-research.html",
       "error": "Inexplicata — Journal of Hispanic Ufology: Título/resumo gerado não comprova aderência ao escopo do Enigma Mundi; artigo descartado"
     },
     {
-      "url": "https://fenomenum.com.br/os-ovnis-na-peninsula-iberica",
-      "error": "Fenomenum Brasil: QUOTA_EXHAUSTED: API gemini retornou HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/gener"
+      "url": "https://www.theblackvault.com/documentarchive/podcast/ep-146-week-in-review-ufo-updates-jfk-files-government-secrets-december-4-2026",
+      "error": "The Black Vault: Título/resumo gerado não comprova aderência ao escopo do Enigma Mundi; artigo descartado"
+    },
+    {
+      "url": "https://www.globalresearch.ca/shadow-government-wears-charity-mask-how-untaxed-fortunes-rule-manipulate-humanity-through-ngos/5947799",
+      "error": "Global Research Geopolitics: HTTP Error 403: Forbidden"
     }
   ],
-  "candidate_count": 75,
-  "attempted_this_run": 3,
-  "message": "Cota do Gemini atingida; geração interrompida para evitar tentativas inúteis. Reportagens válidas já geradas foram preservadas."
+  "candidate_count": 87,
+  "attempted_this_run": 9,
+  "message": "Geração automática ativa: até 3 artigo(s) por execução; no máximo uma tentativa por fonte em cada execução para diversificar os candidatos quando há bloqueios."
 }
