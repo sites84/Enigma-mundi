@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-10T21:23:07.363862+00:00",
-  "article_count": 155,
+  "generated_at": "2026-12-11T11:10:16.469734+00:00",
+  "article_count": 157,
   "articles": [
     {
       "id": "em-f082b034fc",
@@ -27,6 +27,32 @@
         "historia oral",
         "the folklore society",
         "arquivos historicos"
+      ]
+    },
+    {
+      "id": "em-5b2e428f6f",
+      "title": "Investigação de 1969 em Iowa analisa avistamento de OVNI e marca em plantação",
+      "excerpt": "Em julho de 1969, duas jovens relataram um objeto voador não identificado sobre uma lavoura em Iowa. Na manhã seguinte, uma grande marca queimada surgiu no local.",
+      "category": "ufologia",
+      "category_label": "Ufologia",
+      "published_at": "2026-12-09T00:58:27+00:00",
+      "generated_at": "2026-12-11T11:08:18.206552+00:00",
+      "source_name": "Enigma Mundi",
+      "primary_source_name": "Fenomenum Brasil",
+      "source_url": "https://fenomenum.com.br/um-caso-de-pouso-de-ovni-em-iowa/",
+      "url": "https://fenomenum.com.br/um-caso-de-pouso-de-ovni-em-iowa/",
+      "path": "artigos/investigação-de-1969-em-iowa-analisa-avistamento-de-ovni-e-m-5b2e428f6f.html",
+      "status": "published",
+      "post_type": "original_article",
+      "image_url": "https://fenomenum.com.br/wp-content/uploads/2026/12/885451243_122231646890767868_8487814721211756215_n.jpg",
+      "image_source_url": "https://fenomenum.com.br/um-caso-de-pouso-de-ovni-em-iowa/",
+      "image_alt": "Investigação de 1969 em Iowa analisa avistamento de OVNI e marca em plantação",
+      "tags": [
+        "ovni",
+        "iowa",
+        "apro",
+        "investigacao",
+        "marcas_na_vegetacao"
       ]
     },
     {
@@ -263,6 +289,32 @@
         "The Skeptic",
         "desinformação",
         "redes sociais"
+      ]
+    },
+    {
+      "id": "em-a179dddf39",
+      "title": "Documentos do Pentágono revelam plano para bunker de materiais exóticos",
+      "excerpt": "Nova liberação de arquivos secretos traz detalhes sobre um projeto de cofre subterrâneo para guardar amostras biológicas e materiais incomuns.",
+      "category": "arquivos_oficiais",
+      "category_label": "Arquivos oficiais",
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "generated_at": "2026-12-11T11:06:34.500005+00:00",
+      "source_name": "Enigma Mundi",
+      "primary_source_name": "Unexplained Mysteries",
+      "source_url": "https://www.unexplained-mysteries.com/news/400229/latest-ufo-files-release-refers-to-bunker-for-storing-exotic-materials",
+      "url": "https://www.unexplained-mysteries.com/news/400229/latest-ufo-files-release-refers-to-bunker-for-storing-exotic-materials",
+      "path": "artigos/documentos-do-pentágono-revelam-plano-para-bunker-de-materia-a179dddf39.html",
+      "status": "published",
+      "post_type": "original_article",
+      "image_url": "https://www.unexplained-mysteries.com/images/news_large_retina/news-hq-conspiracies.jpg",
+      "image_source_url": "https://www.unexplained-mysteries.com/news/400229/latest-ufo-files-release-refers-to-bunker-for-storing-exotic-materials",
+      "image_alt": "Documentos do Pentágono revelam plano para bunker de materiais exóticos",
+      "tags": [
+        "Pentágono",
+        "óvnis",
+        "arquivos secretos",
+        "Bigelow Aerospace",
+        "misterios"
       ]
     },
     {
