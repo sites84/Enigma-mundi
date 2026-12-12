@@ -1,8 +1,34 @@
 {
   "version": 1,
-  "generated_at": "2026-12-12T04:11:07.363770+00:00",
-  "article_count": 157,
+  "generated_at": "2026-12-12T19:36:17.744375+00:00",
+  "article_count": 158,
   "articles": [
+    {
+      "id": "em-ca2c0d95c7",
+      "title": "Arquivos Oficiais Revelam Novo Lote de Registros Sobre Fenômenos Aéreos Não Identificados",
+      "excerpt": "Novos documentos históricos e desclassificados sobre fenômenos anômalos foram divulgados publicamente, dando continuidade a uma diretriz de abertura governamental.",
+      "category": "arquivos_oficiais",
+      "category_label": "Arquivos oficiais",
+      "published_at": "2026-12-12T01:28:45+00:00",
+      "generated_at": "2026-12-12T19:30:52.370547+00:00",
+      "source_name": "Enigma Mundi",
+      "primary_source_name": "MUFON UFO News",
+      "source_url": "https://mufon.com/2026/12/12/department-of-war-publishes-ninth-release-of-unidentified-anomalous-phenomena-files-on-war-gov-ufo-dec-11-2026/",
+      "url": "https://mufon.com/2026/12/12/department-of-war-publishes-ninth-release-of-unidentified-anomalous-phenomena-files-on-war-gov-ufo-dec-11-2026/",
+      "path": "artigos/arquivos-oficiais-revelam-novo-lote-de-registros-sobre-fenôm-ca2c0d95c7.html",
+      "status": "published",
+      "post_type": "original_article",
+      "image_url": "https://mufon.com/wp-content/uploads/2026/12/ScreenHunter-311.jpg",
+      "image_source_url": "https://mufon.com/2026/12/12/department-of-war-publishes-ninth-release-of-unidentified-anomalous-phenomena-files-on-war-gov-ufo-dec-11-2026/",
+      "image_alt": "Arquivos Oficiais Revelam Novo Lote de Registros Sobre Fenômenos Aéreos Não Identificados",
+      "tags": [
+        "uap",
+        "arquivos confidenciais",
+        "pentagono",
+        "desclassificacao",
+        "mufon"
+      ]
+    },
     {
       "id": "em-f082b034fc",
       "title": "Legado de John Widdowson marca transformação dos estudos de folclore e dialetos no Reino Unido",
