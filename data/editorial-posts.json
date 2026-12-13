@@ -1,8 +1,34 @@
 {
   "version": 1,
-  "generated_at": "2026-12-12T19:36:17.744375+00:00",
-  "article_count": 158,
+  "generated_at": "2026-12-13T08:13:06.652195+00:00",
+  "article_count": 159,
   "articles": [
+    {
+      "id": "em-1d345a3e43",
+      "title": "Alerta Falso sobre Megafuracão no Sudeste do Brasil Distorce Escalas Meteorológicas",
+      "excerpt": "Mensagens alarmistas anunciando um suposto megafuracão com ventos de 450 km/h em São Paulo, Rio de Janeiro e Espírito Santo distorcem dados reais de tempestades emitidos pelo Inmet.",
+      "category": "fact_checking",
+      "category_label": "Investigação e checagem",
+      "published_at": "2026-12-12T18:28:29+00:00",
+      "generated_at": "2026-12-13T08:12:20.577121+00:00",
+      "source_name": "Enigma Mundi",
+      "primary_source_name": "Boatos.org",
+      "source_url": "https://www.boatos.org/ciencia/megafuracao-f5-com-ventos-de-450-km-h-vai-atingir-sudeste-do-brasil.html",
+      "url": "https://www.boatos.org/ciencia/megafuracao-f5-com-ventos-de-450-km-h-vai-atingir-sudeste-do-brasil.html",
+      "path": "artigos/alerta-falso-sobre-megafuracão-no-sudeste-do-brasil-distorce-1d345a3e43.html",
+      "status": "published",
+      "post_type": "original_article",
+      "image_url": "https://www.boatos.org/wp-content/uploads/2026/12/Megafuracao-F5-com-ventos-de-450-kmh-vai-atingir-Sudeste-do-Brasil-diz-boato.jpg",
+      "image_source_url": "https://www.boatos.org/ciencia/megafuracao-f5-com-ventos-de-450-km-h-vai-atingir-sudeste-do-brasil.html",
+      "image_alt": "Alerta Falso sobre Megafuracão no Sudeste do Brasil Distorce Escalas Meteorológicas",
+      "tags": [
+        "meteorologia",
+        "desinformação",
+        "inmet",
+        "furacão",
+        "sudeste"
+      ]
+    },
     {
       "id": "em-ca2c0d95c7",
       "title": "Arquivos Oficiais Revelam Novo Lote de Registros Sobre Fenômenos Aéreos Não Identificados",
