@@ -1,8 +1,34 @@
 {
   "version": 1,
-  "generated_at": "2026-12-14T13:54:40.594864+00:00",
-  "article_count": 159,
+  "generated_at": "2026-12-15T11:25:45.555789+00:00",
+  "article_count": 161,
   "articles": [
+    {
+      "id": "em-9d91ce45be",
+      "title": "A teoria da conspiração sobre programas educacionais para superdotados",
+      "excerpt": "Ex-alunos de programas escolares para superdotados nas décadas de 1980 e 1990 debatem se suas aulas especiais escondiam experimentos secretos da CIA.",
+      "category": "conspiracoes",
+      "category_label": "Teorias da conspiração",
+      "published_at": "2026-12-14T10:00:00+00:00",
+      "generated_at": "2026-12-15T11:24:37.722687+00:00",
+      "source_name": "Enigma Mundi",
+      "primary_source_name": "The Skeptic",
+      "source_url": "https://www.skeptic.org.uk/2026/12/the-gifted-and-talented-education-programme-a-conspiracy-theory-for-elder-millennials/",
+      "url": "https://www.skeptic.org.uk/2026/12/the-gifted-and-talented-education-programme-a-conspiracy-theory-for-elder-millennials/",
+      "path": "artigos/a-teoria-da-conspiração-sobre-programas-educacionais-para-su-9d91ce45be.html",
+      "status": "published",
+      "post_type": "original_article",
+      "image_url": "https://articles.skeptics.nz/_astro/affidavit-requirement-clause.CFlLWcWH_Z241O6u.webp",
+      "image_source_url": "https://www.skeptic.org.uk/2026/12/the-gifted-and-talented-education-programme-a-conspiracy-theory-for-elder-millennials/",
+      "image_alt": "A teoria da conspiração sobre programas educacionais para superdotados",
+      "tags": [
+        "conspirações",
+        "educação",
+        "memória",
+        "história",
+        "internet"
+      ]
+    },
     {
       "id": "em-1d345a3e43",
       "title": "Alerta Falso sobre Megafuracão no Sudeste do Brasil Distorce Escalas Meteorológicas",
@@ -860,6 +886,32 @@
         "tiktok",
         "sobrenatural",
         "viral"
+      ]
+    },
+    {
+      "id": "em-52bbe4c4e6",
+      "title": "Análise desmente vídeo viral sobre suposta levitação de jovem em sala",
+      "excerpt": "Investigação revela que gravação compartilhada nas redes sociais como fenômeno sobrenatural é, na verdade, um curta-metragem de ficção criado para o TikTok.",
+      "category": "fact_checking",
+      "category_label": "Investigação e checagem",
+      "published_at": "2026-11-13T19:35:26+00:00",
+      "generated_at": "2026-12-15T11:25:44.555243+00:00",
+      "source_name": "Enigma Mundi",
+      "primary_source_name": "Boatos.org",
+      "source_url": "https://www.boatos.org/mundo/jovem-levitou-e-foi-arremessada-por-forca-sobrenatural-em-sala.html",
+      "url": "https://www.boatos.org/mundo/jovem-levitou-e-foi-arremessada-por-forca-sobrenatural-em-sala.html",
+      "path": "artigos/análise-desmente-vídeo-viral-sobre-suposta-levitação-de-jove-52bbe4c4e6.html",
+      "status": "published",
+      "post_type": "original_article",
+      "image_url": "https://www.boatos.org/wp-content/uploads/2026/11/Jovem-levitou-e-foi-arremessada-por-forca-sobrenatural-em-sala-diz-boato.jpg",
+      "image_source_url": "https://www.boatos.org/mundo/jovem-levitou-e-foi-arremessada-por-forca-sobrenatural-em-sala.html",
+      "image_alt": "Análise desmente vídeo viral sobre suposta levitação de jovem em sala",
+      "tags": [
+        "fact-checking",
+        "fenômenos sobrenaturais",
+        "redes sociais",
+        "curta-metragem",
+        "boatos"
       ]
     },
     {
