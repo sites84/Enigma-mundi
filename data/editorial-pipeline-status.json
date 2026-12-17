@@ -1,29 +1,21 @@
 {
-  "updated_at": "2026-12-17T16:55:52.867002+00:00",
+  "updated_at": "2026-12-17T21:06:20.275216+00:00",
   "provider": "gemini",
-  "model": "gemini-3.5-flash-lite",
+  "model": "gemini-3.8-flash",
   "existing_articles": 162,
-  "generated_this_run": 1,
-  "status": "partial_quota_exhausted",
+  "generated_this_run": 0,
+  "status": "quota_exhausted",
   "errors": [
     {
-      "url": "https://cryptomundo.com/bigfoot-report/bigfoot-gta6",
-      "error": "Cryptomundo Monster Hunting: The read operation timed out"
-    },
-    {
-      "url": "https://www.unexplained-mysteries.com/news/400242/latest-ufo-files-reveal-encounter-with-alien-bodies-at-us-military-base",
+      "url": "https://www.unexplained-mysteries.com/news/400245/dow-awards-49-million-contract-to-uap-declassification-efforts",
       "error": "Unexplained Mysteries: The read operation timed out"
     },
     {
-      "url": "https://mufon.com/2026/12/09/uap-check-weekly-news-review",
-      "error": "MUFON UFO News: The read operation timed out"
-    },
-    {
-      "url": "https://fenomenum.com.br/contato-com-ovni-resulta-em-morte-na-colombia",
-      "error": "Fenomenum Brasil: QUOTA_EXHAUSTED: API gemini retornou HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googlea"
+      "url": "https://inexplicata.blogspot.com/2026/12/chile-ufos-return-to-valle-de-elqui-2026.html",
+      "error": "Inexplicata — Journal of Hispanic Ufology: QUOTA_EXHAUSTED: API gemini retornou HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googlea"
     }
   ],
-  "candidate_count": 88,
-  "attempted_this_run": 5,
+  "candidate_count": 90,
+  "attempted_this_run": 2,
   "message": "Cota do Gemini atingida; geração interrompida para evitar tentativas inúteis. Reportagens válidas já geradas foram preservadas."
 }
