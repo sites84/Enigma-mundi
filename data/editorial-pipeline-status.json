@@ -1,17 +1,41 @@
 {
-  "updated_at": "2026-12-18T05:49:07.400811+00:00",
+  "updated_at": "2026-12-18T12:33:05.049823+00:00",
   "provider": "gemini",
   "model": "gemini-3.8-flash",
-  "existing_articles": 164,
-  "generated_this_run": 0,
-  "status": "quota_exhausted",
+  "existing_articles": 166,
+  "generated_this_run": 2,
+  "status": "completed",
   "errors": [
     {
-      "url": "https://www.unexplained-mysteries.com/news/400245/dow-awards-49-million-contract-to-uap-declassification-efforts",
-      "error": "Unexplained Mysteries: QUOTA_EXHAUSTED: API gemini retornou HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googlea"
+      "url": "https://www.unexplained-mysteries.com/news/400242/latest-ufo-files-reveal-encounter-with-alien-bodies-at-us-military-base",
+      "error": "Unexplained Mysteries: The read operation timed out"
+    },
+    {
+      "url": "https://inexplicata.blogspot.com/2026/12/chile-ufos-return-to-valle-de-elqui-2026.html",
+      "error": "Inexplicata — Journal of Hispanic Ufology: The read operation timed out"
+    },
+    {
+      "url": "https://mufon.com/2026/12/09/uap-check-weekly-news-review",
+      "error": "MUFON UFO News: The read operation timed out"
+    },
+    {
+      "url": "https://fenomenum.com.br/contato-com-ovni-resulta-em-morte-na-colombia",
+      "error": "Fenomenum Brasil: Título/resumo gerado não comprova aderência ao escopo do Enigma Mundi; artigo descartado"
+    },
+    {
+      "url": "https://michelchossudovsky.substack.com/p/new-world-order-crisis-reproduction-real-life-food-water-fuel-fundamental-necessities-life-jeopardy",
+      "error": "Global Research Geopolitics: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://www.theblackvault.com/documentarchive/bush-presidential-library-releases-uap-records-as-outstanding-foia-requests-face-delays-of-up-to-12-more-years",
+      "error": "The Black Vault: The read operation timed out"
+    },
+    {
+      "url": "https://www.folklore-society.com/blog/post/folklore-exhibition-at-cambridge-museum",
+      "error": "The Folklore Society UK: Texto da página insuficiente (775 caracteres) e descrição RSS curta (46 caracteres); candidato preservado para próxima execução"
     }
   ],
-  "candidate_count": 85,
-  "attempted_this_run": 1,
-  "message": "Cota do Gemini atingida; geração interrompida para evitar tentativas inúteis. Reportagens válidas já geradas foram preservadas."
+  "candidate_count": 89,
+  "attempted_this_run": 9,
+  "message": "Geração automática ativa: até 3 artigo(s) por execução; no máximo uma tentativa por fonte em cada execução para diversificar os candidatos quando há bloqueios."
 }

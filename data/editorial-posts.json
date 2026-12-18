@@ -1,8 +1,34 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T05:49:07.396329+00:00",
-  "article_count": 164,
+  "generated_at": "2026-12-18T12:33:05.046029+00:00",
+  "article_count": 166,
   "articles": [
+    {
+      "id": "em-6cec5cbaa8",
+      "title": "EUA publicam centenas de documentos históricos e relatos sobre fenômenos anômalos",
+      "excerpt": "Governo dos Estados Unidos reúne em portal público centenas de arquivos sobre óvnis desde a década de 1940, sem encontrar comprovação de origem extraterrestre.",
+      "category": "arquivos_oficiais",
+      "category_label": "Arquivos oficiais",
+      "published_at": "2026-12-17T07:00:00+00:00",
+      "generated_at": "2026-12-18T12:32:17.090961+00:00",
+      "source_name": "Enigma Mundi",
+      "primary_source_name": "New Scientist — Space",
+      "source_url": "https://www.newscientist.com/article/2595235-the-us-government-released-hundreds-of-documents-on-ufos-this-year/",
+      "url": "https://www.newscientist.com/article/2595235-the-us-government-released-hundreds-of-documents-on-ufos-this-year/",
+      "path": "artigos/eua-publicam-centenas-de-documentos-históricos-e-relatos-sob-6cec5cbaa8.html",
+      "status": "published",
+      "post_type": "original_article",
+      "image_url": "https://www.newscientist.com/wp-content/uploads/2026/10/SEI_317693711.jpg",
+      "image_source_url": "https://www.newscientist.com/article/2595235-the-us-government-released-hundreds-of-documents-on-ufos-this-year/",
+      "image_alt": "EUA publicam centenas de documentos históricos e relatos sobre fenômenos anômalos",
+      "tags": [
+        "UAP",
+        "óvnis",
+        "documentos oficiais",
+        "Departamento de Defesa",
+        "Nasa"
+      ]
+    },
     {
       "id": "em-2fbfb7281c",
       "title": "Relatos apontam suposto mistério do Pé-Grande nos pântanos de Grand Theft Auto 6",
@@ -313,6 +339,32 @@
         "arquivos confidenciais",
         "transparência governamental",
         "teorias da conspiração"
+      ]
+    },
+    {
+      "id": "em-4247f64b3f",
+      "title": "Relatos de abdução desafiam a ciência entre a psicologia e o inexplicável",
+      "excerpt": "Relatos de abdução revelam traumas psicológicos autênticos, influências culturais e enigmas que desafiam explicações psiquiátricas tradicionais.",
+      "category": "ufologia",
+      "category_label": "Ufologia",
+      "published_at": "2026-12-01T21:54:51+00:00",
+      "generated_at": "2026-12-18T12:31:42.194038+00:00",
+      "source_name": "Enigma Mundi",
+      "primary_source_name": "Revista UFO Brasil",
+      "source_url": "https://ufo.com.br/experiencias-de-abducao-e-visitas-de-dormitorio/",
+      "url": "https://ufo.com.br/experiencias-de-abducao-e-visitas-de-dormitorio/",
+      "path": "artigos/relatos-de-abdução-desafiam-a-ciência-entre-a-psicologia-e-o-4247f64b3f.html",
+      "status": "published",
+      "post_type": "original_article",
+      "image_url": "https://ufo.com.br/wp-content/uploads/2022/12/df3d83cdaf0f6a97986bb5f9608a5cf71568643009.jpg",
+      "image_source_url": "https://ufo.com.br/experiencias-de-abducao-e-visitas-de-dormitorio/",
+      "image_alt": "Relatos de abdução desafiam a ciência entre a psicologia e o inexplicável",
+      "tags": [
+        "abdução",
+        "ufologia",
+        "consciência",
+        "visitas de dormitório",
+        "fenômenos anômalos"
       ]
     },
     {
