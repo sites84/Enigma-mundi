@@ -1,49 +1,29 @@
 {
-  "updated_at": "2026-12-18T17:56:46.579180+00:00",
+  "updated_at": "2026-12-18T21:52:31.301362+00:00",
   "provider": "gemini",
   "model": "gemini-3.8-flash",
   "existing_articles": 166,
   "generated_this_run": 0,
-  "status": "errors",
+  "status": "quota_exhausted",
   "errors": [
     {
-      "url": "https://www.unexplained-mysteries.com/news/400245/dow-awards-49-million-contract-to-uap-declassification-efforts",
-      "error": "Unexplained Mysteries: The read operation timed out"
+      "url": "https://www.unexplained-mysteries.com/news/400242/latest-ufo-files-reveal-encounter-with-alien-bodies-at-us-military-base",
+      "error": "Unexplained Mysteries: Título/resumo gerado não comprova aderência ao escopo do Enigma Mundi; artigo descartado"
     },
     {
-      "url": "https://inexplicata.blogspot.com/2026/11/argentina-alleged-ufos-spotted-hovering_0194104768.html",
-      "error": "Inexplicata — Journal of Hispanic Ufology: HTTP Error 429: Too Many Requests"
+      "url": "https://inexplicata.blogspot.com/2026/12/chile-ufos-return-to-valle-de-elqui-2026.html",
+      "error": "Inexplicata — Journal of Hispanic Ufology: The read operation timed out"
     },
     {
-      "url": "https://fenomenum.com.br/rapazes-observam-ovni-sobre-campo-de-futebol-em-poole-na-inglaterra",
-      "error": "Fenomenum Brasil: The read operation timed out"
+      "url": "https://mufon.com/2026/12/09/uap-check-weekly-news-review",
+      "error": "MUFON UFO News: The read operation timed out"
     },
     {
-      "url": "https://www.theblackvault.com/documentarchive/newly-released-audio-revisits-the-air-forces-historic-1952-ufo-press-conference",
-      "error": "The Black Vault: The read operation timed out"
-    },
-    {
-      "url": "https://earthsky.org/human-world/pentagon-uap-files-part-9-washington-dc-1952",
-      "error": "EarthSky: The read operation timed out"
-    },
-    {
-      "url": "https://www.metabunk.org/threads/brazil-plane-with-crossing-uap-airbus-a320.15247",
-      "error": "Metabunk: The read operation timed out"
-    },
-    {
-      "url": "https://www.conspiracywatch.info/cw_video/le-reel-nest-pas-une-opinion-complorama-arrive-en-kiosque",
-      "error": "Conspiracy Watch: The read operation timed out"
-    },
-    {
-      "url": "https://www.atlasobscura.com/places/a-seance-with-victor",
-      "error": "Atlas Obscura: The read operation timed out"
-    },
-    {
-      "url": "https://www.newscientist.com/article/2590719-negligence-or-cover-up-solving-the-mystery-of-europes-missing-supernova",
-      "error": "New Scientist — Space: Título/resumo gerado não comprova aderência ao escopo do Enigma Mundi; artigo descartado"
+      "url": "https://fenomenum.com.br/contato-com-ovni-resulta-em-morte-na-colombia",
+      "error": "Fenomenum Brasil: QUOTA_EXHAUSTED: API gemini retornou HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googlea"
     }
   ],
-  "candidate_count": 81,
-  "attempted_this_run": 9,
-  "message": "Geração automática ativa: até 3 artigo(s) por execução; no máximo uma tentativa por fonte em cada execução para diversificar os candidatos quando há bloqueios."
+  "candidate_count": 77,
+  "attempted_this_run": 4,
+  "message": "Cota do Gemini atingida; geração interrompida para evitar tentativas inúteis. Reportagens válidas já geradas foram preservadas."
 }
