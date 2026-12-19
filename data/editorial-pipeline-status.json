@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T13:10:04.080726+00:00",
+  "updated_at": "2026-12-19T17:38:19.295530+00:00",
   "provider": "gemini",
   "model": "gemini-3.8-flash",
   "existing_articles": 166,
@@ -7,43 +7,43 @@
   "status": "errors",
   "errors": [
     {
-      "url": "https://www.unexplained-mysteries.com/news/400245/dow-awards-49-million-contract-to-uap-declassification-efforts",
+      "url": "https://www.unexplained-mysteries.com/news/400242/latest-ufo-files-reveal-encounter-with-alien-bodies-at-us-military-base",
       "error": "Unexplained Mysteries: The read operation timed out"
     },
     {
-      "url": "https://mufon.com/2026/12/09/uap-check-weekly-news-review",
-      "error": "MUFON UFO News: The read operation timed out"
-    },
-    {
-      "url": "https://inexplicata.blogspot.com/2026/11/argentina-alleged-ufos-spotted-hovering_0194104768.html",
+      "url": "https://inexplicata.blogspot.com/2026/12/chile-ufos-return-to-valle-de-elqui-2026.html",
       "error": "Inexplicata — Journal of Hispanic Ufology: The read operation timed out"
     },
     {
-      "url": "https://fenomenum.com.br/contato-com-ovni-resulta-em-morte-na-colombia",
+      "url": "https://fenomenum.com.br/rapazes-observam-ovni-sobre-campo-de-futebol-em-poole-na-inglaterra",
       "error": "Fenomenum Brasil: The read operation timed out"
     },
     {
-      "url": "https://michelchossudovsky.substack.com/p/new-world-order-crisis-reproduction-real-life-food-water-fuel-fundamental-necessities-life-jeopardy",
-      "error": "Global Research Geopolitics: HTTP Error 403: Forbidden"
-    },
-    {
-      "url": "https://www.theblackvault.com/documentarchive/bush-presidential-library-releases-uap-records-as-outstanding-foia-requests-face-delays-of-up-to-12-more-years",
+      "url": "https://www.theblackvault.com/documentarchive/newly-released-audio-revisits-the-air-forces-historic-1952-ufo-press-conference",
       "error": "The Black Vault: The read operation timed out"
     },
     {
-      "url": "https://www.folklore-society.com/blog/post/folklore-exhibition-at-cambridge-museum",
-      "error": "The Folklore Society UK: Texto da página insuficiente (775 caracteres) e descrição RSS curta (46 caracteres); candidato preservado para próxima execução"
-    },
-    {
-      "url": "https://earthsky.org/human-world/pentagon-uap-files-part-9-washington-dc-1952",
+      "url": "https://earthsky.org/human-world/pentagon-uap-files-part-8-radar-track-analysis",
       "error": "EarthSky: The read operation timed out"
     },
     {
-      "url": "https://www.atlasobscura.com/places/the-old-brick",
+      "url": "https://www.metabunk.org/threads/brazil-plane-with-crossing-uap-airbus-a320.15247",
+      "error": "Metabunk: The read operation timed out"
+    },
+    {
+      "url": "https://www.conspiracywatch.info/cw_video/le-reel-nest-pas-une-opinion-complorama-arrive-en-kiosque",
+      "error": "Conspiracy Watch: <urlopen error timed out>"
+    },
+    {
+      "url": "https://www.atlasobscura.com/places/a-seance-with-victor",
       "error": "Atlas Obscura: The read operation timed out"
+    },
+    {
+      "url": "https://www.snopes.com/fact-check/bigfoot-files-government",
+      "error": "Snopes Urban Legends: The read operation timed out"
     }
   ],
-  "candidate_count": 86,
+  "candidate_count": 79,
   "attempted_this_run": 9,
   "message": "Geração automática ativa: até 3 artigo(s) por execução; no máximo uma tentativa por fonte em cada execução para diversificar os candidatos quando há bloqueios."
 }
