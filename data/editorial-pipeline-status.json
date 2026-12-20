@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T23:22:40.313879+00:00",
+  "updated_at": "2026-12-20T02:18:46.903415+00:00",
   "provider": "gemini",
   "model": "gemini-3.8-flash",
   "existing_articles": 166,
@@ -7,15 +7,31 @@
   "status": "quota_exhausted",
   "errors": [
     {
-      "url": "https://www.unexplained-mysteries.com/news/400242/latest-ufo-files-reveal-encounter-with-alien-bodies-at-us-military-base",
+      "url": "https://www.unexplained-mysteries.com/news/400245/dow-awards-49-million-contract-to-uap-declassification-efforts",
       "error": "Unexplained Mysteries: The read operation timed out"
     },
     {
-      "url": "https://inexplicata.blogspot.com/2026/12/chile-ufos-return-to-valle-de-elqui-2026.html",
-      "error": "Inexplicata — Journal of Hispanic Ufology: QUOTA_EXHAUSTED: API gemini retornou HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googlea"
+      "url": "https://mufon.com/2026/12/09/uap-check-weekly-news-review",
+      "error": "MUFON UFO News: The read operation timed out"
+    },
+    {
+      "url": "https://inexplicata.blogspot.com/2026/11/argentina-alleged-ufos-spotted-hovering_0194104768.html",
+      "error": "Inexplicata — Journal of Hispanic Ufology: The read operation timed out"
+    },
+    {
+      "url": "https://fenomenum.com.br/contato-com-ovni-resulta-em-morte-na-colombia",
+      "error": "Fenomenum Brasil: The read operation timed out"
+    },
+    {
+      "url": "https://michelchossudovsky.substack.com/p/new-world-order-crisis-reproduction-real-life-food-water-fuel-fundamental-necessities-life-jeopardy",
+      "error": "Global Research Geopolitics: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://www.theblackvault.com/documentarchive/bush-presidential-library-releases-uap-records-as-outstanding-foia-requests-face-delays-of-up-to-12-more-years",
+      "error": "The Black Vault: QUOTA_EXHAUSTED: API gemini retornou HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googlea"
     }
   ],
-  "candidate_count": 80,
-  "attempted_this_run": 2,
+  "candidate_count": 83,
+  "attempted_this_run": 6,
   "message": "Cota do Gemini atingida; geração interrompida para evitar tentativas inúteis. Reportagens válidas já geradas foram preservadas."
 }
