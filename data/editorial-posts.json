@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-20T15:14:21.730915+00:00",
-  "article_count": 167,
+  "generated_at": "2026-12-20T19:33:50.755999+00:00",
+  "article_count": 168,
   "articles": [
     {
       "id": "em-e826a4a5fa",
@@ -157,6 +157,32 @@
         "inmet",
         "furacão",
         "sudeste"
+      ]
+    },
+    {
+      "id": "em-5d1a73be5b",
+      "title": "Áudio histórico recuperado revisita a famosa coletiva de imprensa da Força Aérea dos EUA de 1952",
+      "excerpt": "Arquivos de áudio recém-divulgados trazem de volta os debates e explicações oficiais da Força Aérea americana sobre OVNIs ocorridos em Washington.",
+      "category": "arquivos_oficiais",
+      "category_label": "Arquivos oficiais",
+      "published_at": "2026-12-12T15:05:54+00:00",
+      "generated_at": "2026-12-20T19:33:47.939927+00:00",
+      "source_name": "Enigma Mundi",
+      "primary_source_name": "The Black Vault",
+      "source_url": "https://www.theblackvault.com/documentarchive/newly-released-audio-revisits-the-air-forces-historic-1952-ufo-press-conference/",
+      "url": "https://www.theblackvault.com/documentarchive/newly-released-audio-revisits-the-air-forces-historic-1952-ufo-press-conference/",
+      "path": "artigos/áudio-histórico-recuperado-revisita-a-famosa-coletiva-de-imp-5d1a73be5b.html",
+      "status": "published",
+      "post_type": "original_article",
+      "image_url": "https://www.theblackvault.com/documentarchive/wp-content/uploads/2026/12/Project-Blue-Book_-Night-Watch.jpg",
+      "image_source_url": "https://www.theblackvault.com/documentarchive/newly-released-audio-revisits-the-air-forces-historic-1952-ufo-press-conference/",
+      "image_alt": "Áudio histórico recuperado revisita a famosa coletiva de imprensa da Força Aérea dos EUA de 1952",
+      "tags": [
+        "Ufologia",
+        "História",
+        "Pentágono",
+        "Arquivos Oficiais",
+        "1952"
       ]
     },
     {
