@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-21T01:58:52.365450+00:00",
-  "article_count": 168,
+  "generated_at": "2026-12-21T08:47:09.275713+00:00",
+  "article_count": 169,
   "articles": [
     {
       "id": "em-e826a4a5fa",
@@ -53,6 +53,32 @@
         "documentos oficiais",
         "Departamento de Defesa",
         "Nasa"
+      ]
+    },
+    {
+      "id": "em-f1ae73eef1",
+      "title": "Departamento de Guerra financia tecnologia para desclassificação de OVNIs",
+      "excerpt": "Investimento milionário em inteligência artificial visa acelerar a análise e liberação de registros governamentais sobre OVNIs e Ofos.",
+      "category": "arquivos_oficiais",
+      "category_label": "Arquivos oficiais",
+      "published_at": "2026-12-16T11:30:58+00:00",
+      "generated_at": "2026-12-21T08:43:32.506324+00:00",
+      "source_name": "Enigma Mundi",
+      "primary_source_name": "Unexplained Mysteries",
+      "source_url": "https://www.unexplained-mysteries.com/news/400245/dow-awards-49-million-contract-to-uap-declassification-efforts",
+      "url": "https://www.unexplained-mysteries.com/news/400245/dow-awards-49-million-contract-to-uap-declassification-efforts",
+      "path": "artigos/departamento-de-guerra-financia-tecnologia-para-desclassific-f1ae73eef1.html",
+      "status": "published",
+      "post_type": "original_article",
+      "image_url": "https://www.unexplained-mysteries.com/images/news_large/news-hq-ufo-countryside.jpg",
+      "image_source_url": "https://www.unexplained-mysteries.com/news/400245/dow-awards-49-million-contract-to-uap-declassification-efforts",
+      "image_alt": "Departamento de Guerra financia tecnologia para desclassificação de OVNIs",
+      "tags": [
+        "OVNI",
+        "AARO",
+        "Inteligência Artificial",
+        "Desclassificação",
+        "Governo"
       ]
     },
     {
