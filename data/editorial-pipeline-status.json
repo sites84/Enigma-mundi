@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T01:18:02.092683+00:00",
+  "updated_at": "2026-12-22T07:54:23.811222+00:00",
   "provider": "gemini",
   "model": "gemini-3.8-flash",
   "existing_articles": 170,
@@ -7,19 +7,11 @@
   "status": "quota_exhausted",
   "errors": [
     {
-      "url": "https://www.unexplained-mysteries.com/news/400237/new-experiment-tries-to-find-out-if-a-building-can-be-haunted-by-its-past",
-      "error": "Unexplained Mysteries: The read operation timed out"
-    },
-    {
-      "url": "https://inexplicata.blogspot.com/2026/11/argentina-alleged-ufos-spotted-hovering_0194104768.html",
-      "error": "Inexplicata — Journal of Hispanic Ufology: Título/resumo gerado não comprova aderência ao escopo do Enigma Mundi; artigo descartado"
-    },
-    {
-      "url": "https://fenomenum.com.br/contato-com-ovni-resulta-em-morte-na-colombia",
-      "error": "Fenomenum Brasil: QUOTA_EXHAUSTED: API gemini retornou HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googlea"
+      "url": "https://www.unexplained-mysteries.com/news/400242/latest-ufo-files-reveal-encounter-with-alien-bodies-at-us-military-base",
+      "error": "Unexplained Mysteries: QUOTA_EXHAUSTED: API gemini retornou HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googlea"
     }
   ],
-  "candidate_count": 80,
-  "attempted_this_run": 3,
+  "candidate_count": 81,
+  "attempted_this_run": 1,
   "message": "Cota do Gemini atingida; geração interrompida para evitar tentativas inúteis. Reportagens válidas já geradas foram preservadas."
 }
