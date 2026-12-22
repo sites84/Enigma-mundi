@@ -1,49 +1,49 @@
 {
-  "updated_at": "2026-12-22T15:49:47.516177+00:00",
+  "updated_at": "2026-12-22T21:28:55.456968+00:00",
   "provider": "gemini",
-  "model": "gemini-3.5-flash-lite",
+  "model": "gemini-3.8-flash",
   "existing_articles": 170,
   "generated_this_run": 0,
   "status": "errors",
   "errors": [
     {
-      "url": "https://mufon.com/2026/12/09/uap-check-weekly-news-review",
-      "error": "MUFON UFO News: The read operation timed out"
-    },
-    {
-      "url": "https://www.unexplained-mysteries.com/news/400237/new-experiment-tries-to-find-out-if-a-building-can-be-haunted-by-its-past",
+      "url": "https://www.unexplained-mysteries.com/news/400242/latest-ufo-files-reveal-encounter-with-alien-bodies-at-us-military-base",
       "error": "Unexplained Mysteries: The read operation timed out"
     },
     {
-      "url": "https://inexplicata.blogspot.com/2026/11/argentina-alleged-ufos-spotted-hovering_0194104768.html",
-      "error": "Inexplicata — Journal of Hispanic Ufology: HTTP Error 429: Too Many Requests"
-    },
-    {
-      "url": "https://fenomenum.com.br/contato-com-ovni-resulta-em-morte-na-colombia",
+      "url": "https://fenomenum.com.br/rapazes-observam-ovni-sobre-campo-de-futebol-em-poole-na-inglaterra",
       "error": "Fenomenum Brasil: The read operation timed out"
     },
     {
-      "url": "https://www.metabunk.org/threads/rte-irish-tv-ufo-documentary-the-lights-above-the-lake.15248",
-      "error": "Metabunk: Título/resumo gerado não comprova aderência ao escopo do Enigma Mundi; artigo descartado"
+      "url": "https://inexplicata.blogspot.com/2026/10/argentina-multidisciplinary-research.html",
+      "error": "Inexplicata — Journal of Hispanic Ufology: The read operation timed out"
     },
     {
-      "url": "https://michelchossudovsky.substack.com/p/new-world-order-crisis-reproduction-real-life-food-water-fuel-fundamental-necessities-life-jeopardy",
-      "error": "Global Research Geopolitics: HTTP Error 403: Forbidden"
-    },
-    {
-      "url": "https://www.theblackvault.com/documentarchive/bush-presidential-library-releases-uap-records-as-outstanding-foia-requests-face-delays-of-up-to-12-more-years",
-      "error": "The Black Vault: The read operation timed out"
-    },
-    {
-      "url": "https://www.folklore-society.com/blog/post/folklore-exhibition-at-cambridge-museum",
-      "error": "The Folklore Society UK: Texto da página insuficiente (775 caracteres) e descrição RSS curta (46 caracteres); candidato preservado para próxima execução"
-    },
-    {
-      "url": "https://earthsky.org/human-world/pentagon-uap-files-part-9-washington-dc-1952",
+      "url": "https://earthsky.org/human-world/pentagon-uap-files-part-8-radar-track-analysis",
       "error": "EarthSky: The read operation timed out"
+    },
+    {
+      "url": "https://www.conspiracywatch.info/cw_video/jour-de-sortie-pour-complorama",
+      "error": "Conspiracy Watch: <urlopen error timed out>"
+    },
+    {
+      "url": "https://www.atlasobscura.com/places/the-old-brick",
+      "error": "Atlas Obscura: The read operation timed out"
+    },
+    {
+      "url": "https://www.metabunk.org/threads/dal500-seeing-multiple-uap-contacts.15245",
+      "error": "Metabunk: The read operation timed out"
+    },
+    {
+      "url": "https://www.newscientist.com/article/2590719-negligence-or-cover-up-solving-the-mystery-of-europes-missing-supernova",
+      "error": "New Scientist — Space: The read operation timed out"
+    },
+    {
+      "url": "https://www.snopes.com/fact-check/bigfoot-files-government",
+      "error": "Snopes Urban Legends: The read operation timed out"
     }
   ],
-  "candidate_count": 76,
+  "candidate_count": 75,
   "attempted_this_run": 9,
   "message": "Geração automática ativa: até 3 artigo(s) por execução; no máximo uma tentativa por fonte em cada execução para diversificar os candidatos quando há bloqueios."
 }
