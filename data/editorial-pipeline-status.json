@@ -1,37 +1,17 @@
 {
-  "updated_at": "2026-12-23T16:32:58.219602+00:00",
+  "updated_at": "2026-12-23T21:28:38.036290+00:00",
   "provider": "gemini",
-  "model": "gemini-3.5-flash-lite",
+  "model": "gemini-3.8-flash",
   "existing_articles": 170,
   "generated_this_run": 0,
   "status": "quota_exhausted",
   "errors": [
     {
-      "url": "https://mufon.com/2026/12/09/uap-check-weekly-news-review",
-      "error": "MUFON UFO News: The read operation timed out"
-    },
-    {
-      "url": "https://www.unexplained-mysteries.com/news/400237/new-experiment-tries-to-find-out-if-a-building-can-be-haunted-by-its-past",
-      "error": "Unexplained Mysteries: The read operation timed out"
-    },
-    {
-      "url": "https://fenomenum.com.br/rapazes-observam-ovni-sobre-campo-de-futebol-em-poole-na-inglaterra",
-      "error": "Fenomenum Brasil: The read operation timed out"
-    },
-    {
-      "url": "https://inexplicata.blogspot.com/2026/10/argentina-multidisciplinary-research.html",
-      "error": "Inexplicata — Journal of Hispanic Ufology: Título/resumo gerado não comprova aderência ao escopo do Enigma Mundi; artigo descartado"
-    },
-    {
-      "url": "https://earthsky.org/human-world/pentagon-uap-files-part-9-washington-dc-1952",
-      "error": "EarthSky: The read operation timed out"
-    },
-    {
-      "url": "https://www.conspiracywatch.info/cw_video/la-justice-a-lepreuve-du-complotisme-eric-halphen",
-      "error": "Conspiracy Watch: QUOTA_EXHAUSTED: API gemini retornou HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googlea"
+      "url": "https://www.unexplained-mysteries.com/news/400242/latest-ufo-files-reveal-encounter-with-alien-bodies-at-us-military-base",
+      "error": "Unexplained Mysteries: QUOTA_EXHAUSTED: API gemini retornou HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googlea"
     }
   ],
-  "candidate_count": 77,
-  "attempted_this_run": 6,
+  "candidate_count": 80,
+  "attempted_this_run": 1,
   "message": "Cota do Gemini atingida; geração interrompida para evitar tentativas inúteis. Reportagens válidas já geradas foram preservadas."
 }
