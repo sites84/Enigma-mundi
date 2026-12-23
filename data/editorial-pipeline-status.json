@@ -1,49 +1,37 @@
 {
-  "updated_at": "2026-12-23T08:44:33.041624+00:00",
+  "updated_at": "2026-12-23T16:32:58.219602+00:00",
   "provider": "gemini",
   "model": "gemini-3.5-flash-lite",
   "existing_articles": 170,
   "generated_this_run": 0,
-  "status": "errors",
+  "status": "quota_exhausted",
   "errors": [
     {
-      "url": "https://www.unexplained-mysteries.com/news/400242/latest-ufo-files-reveal-encounter-with-alien-bodies-at-us-military-base",
+      "url": "https://mufon.com/2026/12/09/uap-check-weekly-news-review",
+      "error": "MUFON UFO News: The read operation timed out"
+    },
+    {
+      "url": "https://www.unexplained-mysteries.com/news/400237/new-experiment-tries-to-find-out-if-a-building-can-be-haunted-by-its-past",
       "error": "Unexplained Mysteries: The read operation timed out"
     },
     {
-      "url": "https://inexplicata.blogspot.com/2026/11/argentina-alleged-ufos-spotted-hovering_0194104768.html",
-      "error": "Inexplicata — Journal of Hispanic Ufology: HTTP Error 429: Too Many Requests"
-    },
-    {
-      "url": "https://fenomenum.com.br/contato-com-ovni-resulta-em-morte-na-colombia",
+      "url": "https://fenomenum.com.br/rapazes-observam-ovni-sobre-campo-de-futebol-em-poole-na-inglaterra",
       "error": "Fenomenum Brasil: The read operation timed out"
     },
     {
-      "url": "https://www.metabunk.org/threads/rte-irish-tv-ufo-documentary-the-lights-above-the-lake.15248",
-      "error": "Metabunk: The read operation timed out"
+      "url": "https://inexplicata.blogspot.com/2026/10/argentina-multidisciplinary-research.html",
+      "error": "Inexplicata — Journal of Hispanic Ufology: Título/resumo gerado não comprova aderência ao escopo do Enigma Mundi; artigo descartado"
     },
     {
-      "url": "https://michelchossudovsky.substack.com/p/new-world-order-crisis-reproduction-real-life-food-water-fuel-fundamental-necessities-life-jeopardy",
-      "error": "Global Research Geopolitics: HTTP Error 403: Forbidden"
+      "url": "https://earthsky.org/human-world/pentagon-uap-files-part-9-washington-dc-1952",
+      "error": "EarthSky: The read operation timed out"
     },
     {
-      "url": "https://www.theblackvault.com/documentarchive/bush-presidential-library-releases-uap-records-as-outstanding-foia-requests-face-delays-of-up-to-12-more-years",
-      "error": "The Black Vault: The read operation timed out"
-    },
-    {
-      "url": "https://www.folklore-society.com/blog/post/folklore-exhibition-at-cambridge-museum",
-      "error": "The Folklore Society UK: Texto da página insuficiente (775 caracteres) e descrição RSS curta (46 caracteres); candidato preservado para próxima execução"
-    },
-    {
-      "url": "https://earthsky.org/human-world/pentagon-uap-files-part-8-radar-track-analysis",
-      "error": "EarthSky: Nenhum dos modelos Gemini disponíveis produziu uma reportagem válida. gemini-3.8-flash: API gemini retornou HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a | gemini-2.5-flash: API gemini retornou HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flas"
-    },
-    {
-      "url": "https://www.conspiracywatch.info/cw_video/jour-de-sortie-pour-complorama",
-      "error": "Conspiracy Watch: Título/resumo gerado não comprova aderência ao escopo do Enigma Mundi; artigo descartado"
+      "url": "https://www.conspiracywatch.info/cw_video/la-justice-a-lepreuve-du-complotisme-eric-halphen",
+      "error": "Conspiracy Watch: QUOTA_EXHAUSTED: API gemini retornou HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googlea"
     }
   ],
-  "candidate_count": 83,
-  "attempted_this_run": 9,
-  "message": "Geração automática ativa: até 3 artigo(s) por execução; no máximo uma tentativa por fonte em cada execução para diversificar os candidatos quando há bloqueios."
+  "candidate_count": 77,
+  "attempted_this_run": 6,
+  "message": "Cota do Gemini atingida; geração interrompida para evitar tentativas inúteis. Reportagens válidas já geradas foram preservadas."
 }
