@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T21:28:38.036290+00:00",
+  "updated_at": "2026-12-24T01:46:06.722845+00:00",
   "provider": "gemini",
   "model": "gemini-3.8-flash",
   "existing_articles": 170,
@@ -7,11 +7,11 @@
   "status": "quota_exhausted",
   "errors": [
     {
-      "url": "https://www.unexplained-mysteries.com/news/400242/latest-ufo-files-reveal-encounter-with-alien-bodies-at-us-military-base",
-      "error": "Unexplained Mysteries: QUOTA_EXHAUSTED: API gemini retornou HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googlea"
+      "url": "https://mufon.com/2026/12/09/uap-check-weekly-news-review",
+      "error": "MUFON UFO News: QUOTA_EXHAUSTED: API gemini retornou HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googlea"
     }
   ],
-  "candidate_count": 80,
+  "candidate_count": 84,
   "attempted_this_run": 1,
   "message": "Cota do Gemini atingida; geração interrompida para evitar tentativas inúteis. Reportagens válidas já geradas foram preservadas."
 }
