@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-24T01:46:06.720259+00:00",
-  "article_count": 170,
+  "generated_at": "2026-12-24T08:45:37.131215+00:00",
+  "article_count": 171,
   "articles": [
     {
       "id": "em-e826a4a5fa",
@@ -53,6 +53,33 @@
         "documentos oficiais",
         "Departamento de Defesa",
         "Nasa"
+      ]
+    },
+    {
+      "id": "em-ac45f4d619",
+      "title": "Pentágono divulga nono lote de arquivos desclassificados sobre OVNIs",
+      "excerpt": "Documentos liberados pelos Estados Unidos revelam relatórios históricos de 1952 sobre Washington e novos relatos de fenômenos aéreos não identificados.",
+      "category": "arquivos_oficiais",
+      "category_label": "Arquivos oficiais",
+      "published_at": "2026-12-16T12:39:00+00:00",
+      "generated_at": "2026-12-24T08:44:50.300519+00:00",
+      "source_name": "Enigma Mundi",
+      "primary_source_name": "EarthSky",
+      "source_url": "https://earthsky.org/human-world/pentagon-uap-files-part-9-washington-dc-1952/",
+      "url": "https://earthsky.org/human-world/pentagon-uap-files-part-9-washington-dc-1952/",
+      "path": "artigos/pentágono-divulga-nono-lote-de-arquivos-desclassificados-sob-ac45f4d619.html",
+      "status": "published",
+      "post_type": "original_article",
+      "image_url": "https://earthsky.org/upl/2026/12/flying-saucers-Washington-DC-July-19-1952-National-Archives-Washington-Post.jpg",
+      "image_source_url": "https://earthsky.org/human-world/pentagon-uap-files-part-9-washington-dc-1952/",
+      "image_alt": "Pentágono divulga nono lote de arquivos desclassificados sobre OVNIs",
+      "tags": [
+        "pentagono",
+        "ovnis",
+        "uap",
+        "arquivos_desclassificados",
+        "aaro",
+        "washington_1952"
       ]
     },
     {
