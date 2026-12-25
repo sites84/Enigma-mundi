@@ -1,8 +1,60 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T01:41:13.460386+00:00",
-  "article_count": 171,
+  "generated_at": "2026-12-25T08:57:16.010905+00:00",
+  "article_count": 173,
   "articles": [
+    {
+      "id": "em-7bd8f284e9",
+      "title": "Documentário da TV irlandesa examina supostas sondas alienígenas e fórmulas de previsão",
+      "excerpt": "Uma produção recente da emissora pública RTE acompanha um pesquisador independente que afirma prever a passagem de órbites extraterrestres.",
+      "category": "ufologia",
+      "category_label": "Ufologia",
+      "published_at": "2026-12-18T15:57:12+00:00",
+      "generated_at": "2026-12-25T08:54:24.327232+00:00",
+      "source_name": "Enigma Mundi",
+      "primary_source_name": "Metabunk",
+      "source_url": "https://www.metabunk.org/threads/rte-irish-tv-ufo-documentary-the-lights-above-the-lake.15248/",
+      "url": "https://www.metabunk.org/threads/rte-irish-tv-ufo-documentary-the-lights-above-the-lake.15248/",
+      "path": "artigos/documentário-da-tv-irlandesa-examina-supostas-sondas-alieníg-7bd8f284e9.html",
+      "status": "published",
+      "post_type": "original_article",
+      "image_url": "https://www.metabunk.org/attachments/1797617284681-png.95331/?id=380746",
+      "image_source_url": "https://www.metabunk.org/threads/rte-irish-tv-ufo-documentary-the-lights-above-the-lake.15248/",
+      "image_alt": "Documentário da TV irlandesa examina supostas sondas alienígenas e fórmulas de previsão",
+      "tags": [
+        "ufologia",
+        "irlanda",
+        "documentario",
+        "sats",
+        "misterio"
+      ]
+    },
+    {
+      "id": "em-a6186e14d8",
+      "title": "Investigação sobre o suposto contato com OVNI que culminou em morte na Colômbia",
+      "excerpt": "Em julho de 1969, um avistamento luminoso na Colômbia foi seguido pelo adoecimento fatal de um fazendeiro, gerando décadas de mistério e relatos inconclusivos.",
+      "category": "misterios",
+      "category_label": "Mistérios",
+      "published_at": "2026-12-17T12:35:04+00:00",
+      "generated_at": "2026-12-25T08:53:46.642549+00:00",
+      "source_name": "Enigma Mundi",
+      "primary_source_name": "Fenomenum Brasil",
+      "source_url": "https://fenomenum.com.br/contato-com-ovni-resulta-em-morte-na-colombia",
+      "url": "https://fenomenum.com.br/contato-com-ovni-resulta-em-morte-na-colombia",
+      "path": "artigos/investigação-sobre-o-suposto-contato-com-ovni-que-culminou-e-a6186e14d8.html",
+      "status": "published",
+      "post_type": "original_article",
+      "image_url": "https://fenomenum.com.br/wp-content/uploads/2026/12/0b1d9f98-9ea0-4f5c-8068-d76d519e8f08.webp",
+      "image_source_url": "https://fenomenum.com.br/contato-com-ovni-resulta-em-morte-na-colombia",
+      "image_alt": "Investigação sobre o suposto contato com OVNI que culminou em morte na Colômbia",
+      "tags": [
+        "ovni",
+        "colombia",
+        "anolaima",
+        "arcesio bermudez",
+        "fenomenum brasil"
+      ]
+    },
     {
       "id": "em-e826a4a5fa",
       "title": "Suposto Ovni cruzando com aeronave no Brasil gera debate online",
