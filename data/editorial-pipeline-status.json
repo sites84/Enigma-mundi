@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T16:31:19.319659+00:00",
+  "updated_at": "2026-12-25T21:30:20.982918+00:00",
   "provider": "gemini",
   "model": "gemini-3.8-flash",
   "existing_articles": 173,
@@ -7,35 +7,15 @@
   "status": "quota_exhausted",
   "errors": [
     {
-      "url": "https://inexplicata.blogspot.com/2026/12/argentina-pilot-witnesses-ufos-over.html",
-      "error": "Inexplicata — Journal of Hispanic Ufology: HTTP Error 429: Too Many Requests"
-    },
-    {
-      "url": "https://www.unexplained-mysteries.com/news/400251/truck-driver-encounters-bigfoot-in-remote-town-in-michigan",
+      "url": "https://www.unexplained-mysteries.com/news/400242/latest-ufo-files-reveal-encounter-with-alien-bodies-at-us-military-base",
       "error": "Unexplained Mysteries: The read operation timed out"
     },
     {
-      "url": "https://fenomenum.com.br/rapazes-observam-ovni-sobre-campo-de-futebol-em-poole-na-inglaterra",
-      "error": "Fenomenum Brasil: The read operation timed out"
-    },
-    {
-      "url": "https://www.conspiracywatch.info/cw_video/jour-de-sortie-pour-complorama",
-      "error": "Conspiracy Watch: The read operation timed out"
-    },
-    {
-      "url": "https://www.atlasobscura.com/places/the-old-brick",
-      "error": "Atlas Obscura: The read operation timed out"
-    },
-    {
-      "url": "https://www.metabunk.org/threads/dal500-seeing-multiple-uap-contacts.15245",
-      "error": "Metabunk: The read operation timed out"
-    },
-    {
-      "url": "https://www.newscientist.com/article/2590719-negligence-or-cover-up-solving-the-mystery-of-europes-missing-supernova",
-      "error": "New Scientist — Space: QUOTA_EXHAUSTED: API gemini retornou HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googlea"
+      "url": "https://mufon.com/2026/12/09/uap-check-weekly-news-review",
+      "error": "MUFON UFO News: QUOTA_EXHAUSTED: API gemini retornou HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googlea"
     }
   ],
-  "candidate_count": 76,
-  "attempted_this_run": 7,
+  "candidate_count": 79,
+  "attempted_this_run": 2,
   "message": "Cota do Gemini atingida; geração interrompida para evitar tentativas inúteis. Reportagens válidas já geradas foram preservadas."
 }
