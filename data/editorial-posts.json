@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-26T14:55:14.102340+00:00",
-  "article_count": 173,
+  "generated_at": "2026-12-26T19:24:06.126282+00:00",
+  "article_count": 174,
   "articles": [
     {
       "id": "em-7bd8f284e9",
@@ -236,6 +236,32 @@
         "memória",
         "história",
         "internet"
+      ]
+    },
+    {
+      "id": "em-b46cc6ebc2",
+      "title": "Novos arquivos do Pentágono revelam suposto contato com corpos alienígenas",
+      "excerpt": "Documentos desclassificados do governo americano apontam testemunho de agente federal sobre carcaças extraterrestres na Base Aérea de Minot.",
+      "category": "arquivos_oficiais",
+      "category_label": "Arquivos oficiais",
+      "published_at": "2026-12-13T12:40:03+00:00",
+      "generated_at": "2026-12-26T19:21:40.496805+00:00",
+      "source_name": "Enigma Mundi",
+      "primary_source_name": "Unexplained Mysteries",
+      "source_url": "https://www.unexplained-mysteries.com/news/400242/latest-ufo-files-reveal-encounter-with-alien-bodies-at-us-military-base",
+      "url": "https://www.unexplained-mysteries.com/news/400242/latest-ufo-files-reveal-encounter-with-alien-bodies-at-us-military-base",
+      "path": "artigos/novos-arquivos-do-pentágono-revelam-suposto-contato-com-corp-b46cc6ebc2.html",
+      "status": "published",
+      "post_type": "original_article",
+      "image_url": "https://www.unexplained-mysteries.com/images/news_large/news-hq-ufo-swamp.jpg",
+      "image_source_url": "https://www.unexplained-mysteries.com/news/400242/latest-ufo-files-reveal-encounter-with-alien-bodies-at-us-military-base",
+      "image_alt": "Novos arquivos do Pentágono revelam suposto contato com corpos alienígenas",
+      "tags": [
+        "ufologia",
+        "pentagono",
+        "arquivos oficiais",
+        "bases militares",
+        "misterios"
       ]
     },
     {
