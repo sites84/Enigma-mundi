@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-27T20:57:11.143866+00:00",
-  "article_count": 174,
+  "generated_at": "2026-12-28T00:53:39.828823+00:00",
+  "article_count": 175,
   "articles": [
     {
       "id": "em-7bd8f284e9",
@@ -418,6 +418,33 @@
         "historia oral",
         "the folklore society",
         "arquivos historicos"
+      ]
+    },
+    {
+      "id": "em-bb9ed71d69",
+      "title": "Novos arquivos dos EUA e plano canadense redefinem debate sobre UAPs",
+      "excerpt": "Relatórios oficiais do Pentágono, decisões parlamentares no Canadá e revisões de casos históricos trazem novos dados sem confirmar origem extraterrestre.",
+      "category": "arquivos_oficiais",
+      "category_label": "Arquivos oficiais",
+      "published_at": "2026-12-09T02:33:43+00:00",
+      "generated_at": "2026-12-28T00:53:29.370570+00:00",
+      "source_name": "Enigma Mundi",
+      "primary_source_name": "MUFON UFO News",
+      "source_url": "https://mufon.com/2026/12/09/uap-check-weekly-news-review/",
+      "url": "https://mufon.com/2026/12/09/uap-check-weekly-news-review/",
+      "path": "artigos/novos-arquivos-dos-eua-e-plano-canadense-redefinem-debate-so-bb9ed71d69.html",
+      "status": "published",
+      "post_type": "original_article",
+      "image_url": "https://mufon.com/wp-content/uploads/2026/12/ScreenHunter-307-1.jpg",
+      "image_source_url": "https://mufon.com/2026/12/09/uap-check-weekly-news-review/",
+      "image_alt": "Novos arquivos dos EUA e plano canadense redefinem debate sobre UAPs",
+      "tags": [
+        "UAP",
+        "Pentagono",
+        "PURSUE",
+        "Canada",
+        "AAWSAP",
+        "MUFON"
       ]
     },
     {
