@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-28T07:56:49.252110+00:00",
-  "article_count": 176,
+  "generated_at": "2026-12-28T18:58:13.316271+00:00",
+  "article_count": 177,
   "articles": [
     {
       "id": "em-efd65e2255",
@@ -184,6 +184,33 @@
         "Inteligência Artificial",
         "Desclassificação",
         "Governo"
+      ]
+    },
+    {
+      "id": "em-91221c3c09",
+      "title": "Relato de OVNIs no voo DAL500 mobiliza análise sobre reflexos orbitais",
+      "excerpt": "Relatos de tripulantes sobre luzes anômalas no voo DAL500 são examinados por analistas independentes, que apontam clarões orbitais da Starlink como causa provável.",
+      "category": "fact_checking",
+      "category_label": "Investigação e checagem",
+      "published_at": "2026-12-16T10:22:27+00:00",
+      "generated_at": "2026-12-28T18:56:40.515075+00:00",
+      "source_name": "Enigma Mundi",
+      "primary_source_name": "Metabunk",
+      "source_url": "https://www.metabunk.org/threads/dal500-seeing-multiple-uap-contacts.15245/",
+      "url": "https://www.metabunk.org/threads/dal500-seeing-multiple-uap-contacts.15245/",
+      "path": "artigos/relato-de-ovnis-no-voo-dal500-mobiliza-análise-sobre-reflexo-91221c3c09.html",
+      "status": "published",
+      "post_type": "original_article",
+      "image_url": "https://www.metabunk.org/attachments/1797416785000-png.95293/?id=380649",
+      "image_source_url": "https://www.metabunk.org/threads/dal500-seeing-multiple-uap-contacts.15245/",
+      "image_alt": "Relato de OVNIs no voo DAL500 mobiliza análise sobre reflexos orbitais",
+      "tags": [
+        "DAL500",
+        "UAP",
+        "Starlink",
+        "aviação",
+        "astronomia",
+        "Metabunk"
       ]
     },
     {
