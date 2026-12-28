@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-28T00:53:39.832342+00:00",
+  "updated_at": "2026-12-28T07:56:49.256453+00:00",
   "provider": "gemini",
-  "model": "gemini-3.5-flash",
-  "existing_articles": 175,
+  "model": "gemini-3.5-flash-lite",
+  "existing_articles": 176,
   "generated_this_run": 1,
   "status": "partial_quota_exhausted",
   "errors": [
     {
-      "url": "https://inexplicata.blogspot.com/2026/11/argentina-alleged-ufos-spotted-hovering_0194104768.html",
+      "url": "https://inexplicata.blogspot.com/2026/12/argentina-pilot-witnesses-ufos-over.html",
       "error": "Inexplicata — Journal of Hispanic Ufology: HTTP Error 429: Too Many Requests"
     },
     {
-      "url": "https://fenomenum.com.br/rapazes-observam-ovni-sobre-campo-de-futebol-em-poole-na-inglaterra",
-      "error": "Fenomenum Brasil: QUOTA_EXHAUSTED: API gemini retornou HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googlea"
+      "url": "https://www.unexplained-mysteries.com/news/400251/truck-driver-encounters-bigfoot-in-remote-town-in-michigan",
+      "error": "Unexplained Mysteries: QUOTA_EXHAUSTED: API gemini retornou HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googlea"
     }
   ],
   "candidate_count": 82,
