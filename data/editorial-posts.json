@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-31T00:36:41.839316+00:00",
-  "article_count": 180,
+  "generated_at": "2026-12-31T07:16:32.145429+00:00",
+  "article_count": 181,
   "articles": [
     {
       "id": "em-efd65e2255",
@@ -445,6 +445,32 @@
         "Pentágono",
         "Arquivos Oficiais",
         "1952"
+      ]
+    },
+    {
+      "id": "em-27a139277e",
+      "title": "Investigação de suposto pouso de OVNI em Cuenca mobiliza pesquisadores em 1974",
+      "excerpt": "Relato de trabalhador rural sobre OVNI com marcas térmicas no solo e análises laboratoriais em pedras desperta interesse de ufólogos na Espanha.",
+      "category": "ufologia",
+      "category_label": "Ufologia",
+      "published_at": "2026-12-12T13:58:12+00:00",
+      "generated_at": "2026-12-31T07:16:30.078399+00:00",
+      "source_name": "Enigma Mundi",
+      "primary_source_name": "Fenomenum Brasil",
+      "source_url": "https://fenomenum.com.br/o-caso-de-pouso-de-ovni-em-cuenca/",
+      "url": "https://fenomenum.com.br/o-caso-de-pouso-de-ovni-em-cuenca/",
+      "path": "artigos/investigação-de-suposto-pouso-de-ovni-em-cuenca-mobiliza-pes-27a139277e.html",
+      "status": "published",
+      "post_type": "original_article",
+      "image_url": "https://fenomenum.com.br/wp-content/uploads/2026/12/Stendek-Vol-05-No-17-September-1974-1_page-0030-Copia.jpg",
+      "image_source_url": "https://fenomenum.com.br/o-caso-de-pouso-de-ovni-em-cuenca/",
+      "image_alt": "Investigação de suposto pouso de OVNI em Cuenca mobiliza pesquisadores em 1974",
+      "tags": [
+        "Cuenca",
+        "Ufologia",
+        "Espanha",
+        "OVNI",
+        "Investigação"
       ]
     },
     {
