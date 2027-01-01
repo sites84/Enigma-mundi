@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2027-01-01T02:35:57.952456+00:00",
-  "article_count": 182,
+  "generated_at": "2027-01-01T10:14:11.424626+00:00",
+  "article_count": 183,
   "articles": [
     {
       "id": "em-d494da5575",
@@ -706,6 +706,32 @@
         "criptozoologia",
         "john_mionczynski",
         "arquivos_desclassificados"
+      ]
+    },
+    {
+      "id": "em-28c424e976",
+      "title": "Governo dos EUA divulga arquivos históricos sobre avistamentos do Pé-Grande",
+      "excerpt": "Serviço Florestal americano liberou documentos sobre relatos antigos de rastros do Pé-Grande, gerando debates online sobre a existência da criatura.",
+      "category": "arquivos_oficiais",
+      "category_label": "Arquivos oficiais",
+      "published_at": "2026-12-06T00:00:12+00:00",
+      "generated_at": "2027-01-01T10:14:10.424142+00:00",
+      "source_name": "Enigma Mundi",
+      "primary_source_name": "Snopes Urban Legends",
+      "source_url": "https://www.snopes.com/fact-check/bigfoot-files-government/",
+      "url": "https://www.snopes.com/fact-check/bigfoot-files-government/",
+      "path": "artigos/governo-dos-eua-divulga-arquivos-históricos-sobre-avistament-28c424e976.html",
+      "status": "published",
+      "post_type": "original_article",
+      "image_url": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2026/12/bigfoot.jpg",
+      "image_source_url": "https://www.snopes.com/fact-check/bigfoot-files-government/",
+      "image_alt": "Governo dos EUA divulga arquivos históricos sobre avistamentos do Pé-Grande",
+      "tags": [
+        "bigfoot",
+        "arquivos_oficiais",
+        "criptozoologia_lendas",
+        "fact_checking",
+        "misterios"
       ]
     },
     {
