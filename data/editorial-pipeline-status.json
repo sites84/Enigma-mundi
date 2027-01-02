@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T00:02:06.103026+00:00",
+  "updated_at": "2027-01-02T05:52:40.345961+00:00",
   "provider": "gemini",
   "model": "gemini-3.8-flash",
   "existing_articles": 183,
@@ -7,19 +7,15 @@
   "status": "quota_exhausted",
   "errors": [
     {
-      "url": "https://www.unexplained-mysteries.com/news/400258/46-years-on-the-rendlesham-ufo-case-continues-to-intrigue",
-      "error": "Unexplained Mysteries: The read operation timed out"
-    },
-    {
-      "url": "https://inexplicata.blogspot.com/2026/12/argentina-pilot-witnesses-ufos-over.html",
+      "url": "https://inexplicata.blogspot.com/2026/11/argentina-alleged-ufos-spotted-hovering_0194104768.html",
       "error": "Inexplicata — Journal of Hispanic Ufology: The read operation timed out"
     },
     {
-      "url": "https://fenomenum.com.br/um-ovni-acompanhou-um-helicoptero-militar",
+      "url": "https://fenomenum.com.br/ovni-bloqueou-estrada-na-noruega-em-encontro-a-curta-distancia",
       "error": "Fenomenum Brasil: QUOTA_EXHAUSTED: API gemini retornou HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googlea"
     }
   ],
-  "candidate_count": 66,
-  "attempted_this_run": 3,
+  "candidate_count": 69,
+  "attempted_this_run": 2,
   "message": "Cota do Gemini atingida; geração interrompida para evitar tentativas inúteis. Reportagens válidas já geradas foram preservadas."
 }
