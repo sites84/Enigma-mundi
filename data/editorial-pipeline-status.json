@@ -1,49 +1,25 @@
 {
-  "updated_at": "2027-01-01T18:31:58.431306+00:00",
+  "updated_at": "2027-01-02T00:02:06.103026+00:00",
   "provider": "gemini",
-  "model": "gemini-3.5-flash-lite",
+  "model": "gemini-3.8-flash",
   "existing_articles": 183,
   "generated_this_run": 0,
-  "status": "errors",
+  "status": "quota_exhausted",
   "errors": [
     {
-      "url": "https://inexplicata.blogspot.com/2026/11/argentina-alleged-ufos-spotted-hovering_0194104768.html",
-      "error": "Inexplicata — Journal of Hispanic Ufology: HTTP Error 429: Too Many Requests"
+      "url": "https://www.unexplained-mysteries.com/news/400258/46-years-on-the-rendlesham-ufo-case-continues-to-intrigue",
+      "error": "Unexplained Mysteries: The read operation timed out"
     },
     {
-      "url": "https://fenomenum.com.br/ovni-bloqueou-estrada-na-noruega-em-encontro-a-curta-distancia",
-      "error": "Fenomenum Brasil: HTTP Error 500: Internal Server Error"
+      "url": "https://inexplicata.blogspot.com/2026/12/argentina-pilot-witnesses-ufos-over.html",
+      "error": "Inexplicata — Journal of Hispanic Ufology: The read operation timed out"
     },
     {
-      "url": "https://www.theblackvault.com/documentarchive/bush-presidential-library-releases-uap-records-as-outstanding-foia-requests-face-delays-of-up-to-12-more-years",
-      "error": "The Black Vault: The read operation timed out"
-    },
-    {
-      "url": "https://earthsky.org/human-world/pentagon-uap-files-part-8-radar-track-analysis",
-      "error": "EarthSky: Título/resumo gerado não comprova aderência ao escopo do Enigma Mundi; artigo descartado"
-    },
-    {
-      "url": "https://www.conspiracywatch.info/cw_video/la-justice-a-lepreuve-du-complotisme-eric-halphen",
-      "error": "Conspiracy Watch: Título/resumo gerado não comprova aderência ao escopo do Enigma Mundi; artigo descartado"
-    },
-    {
-      "url": "https://ufo.com.br/justica-condena-pecuarista-a-pagar-r-200-mil-por-destruir-geoglifo-arqueologico-no-acre",
-      "error": "Revista UFO Brasil: Título/resumo gerado não comprova aderência ao escopo do Enigma Mundi; artigo descartado"
-    },
-    {
-      "url": "https://www.metabunk.org/threads/combating-threats-exchange-journal-issue-on-uap-nps-aaro.15221",
-      "error": "Metabunk: Título/resumo gerado não comprova aderência ao escopo do Enigma Mundi; artigo descartado"
-    },
-    {
-      "url": "https://mufon.com/2026/11/22/the-briefing-room-with-richard-beckwith-nhi-hiding-in-the-abyss",
-      "error": "MUFON UFO News: The read operation timed out"
-    },
-    {
-      "url": "https://mysteriousuniverse.org/2026/11/Bigfoot-in-Your-Backyard",
-      "error": "Mysterious Universe: Título/resumo gerado não comprova aderência ao escopo do Enigma Mundi; artigo descartado"
+      "url": "https://fenomenum.com.br/um-ovni-acompanhou-um-helicoptero-militar",
+      "error": "Fenomenum Brasil: QUOTA_EXHAUSTED: API gemini retornou HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googlea"
     }
   ],
-  "candidate_count": 68,
-  "attempted_this_run": 9,
-  "message": "Geração automática ativa: até 3 artigo(s) por execução; no máximo uma tentativa por fonte em cada execução para diversificar os candidatos quando há bloqueios."
+  "candidate_count": 66,
+  "attempted_this_run": 3,
+  "message": "Cota do Gemini atingida; geração interrompida para evitar tentativas inúteis. Reportagens válidas já geradas foram preservadas."
 }
